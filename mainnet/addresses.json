@@ -1247,7 +1247,8 @@
       {
         "name": "AaveV3CollateralFuse",
         "versions": {
-          "2025-10-30": "0xc06F56B865F45D4A80707e7d1403767177c44B22"
+          "2025-10-30": "0xc06F56B865F45D4A80707e7d1403767177c44B22",
+          "2026-12-02": "0x9D04966DcA5675F3E068A9E96d5819313f20366F"
         }
       },
       {
@@ -1265,14 +1266,16 @@
       {
         "name": "AaveV3WithPriceOracleMiddlewareBalanceFuse",
         "versions": {
-          "2025-08-21": "0xB12D9640A809543615F221f3609eA34BB1F10b25"
+          "2025-08-21": "0xB12D9640A809543615F221f3609eA34BB1F10b25",
+          "2026-12-02": "0x9516c062f3a9673617f4c8CB63BEe017224B3276"
         }
       },
       {
         "name": "AaveV3WithPriceOracleMiddlewareBalanceLidoFuse",
         "versions": {
           "2025-08-21": "0x1d04A9d1Efa9D0C54e3757503F99d75B8f398BfA",
-          "2026-03-24": "0x366aDb1F9a0743830d2C3Dc3fF0905A28Ca6F789"
+          "2026-03-24": "0x366aDb1F9a0743830d2C3Dc3fF0905A28Ca6F789",
+          "2026-12-02": "0xaf4086Cef5cdCcb9bCb08785B627EE23Be4212e0"
         }
       },
       {
@@ -1314,27 +1317,31 @@
       {
         "name": "AsyncActionFuse",
         "versions": {
-          "2025-11-18": "0x04Bd1E6CaF008Ed831f888ced406cd616C671870"
+          "2025-11-18": "0x04Bd1E6CaF008Ed831f888ced406cd616C671870",
+          "2026-12-02": "0xA6440B83291256f42E37147c067a84aA2A497907"
         }
       },
       {
         "name": "BalanceFuseAaveV3",
         "versions": {
-          "2024-09-29": "0x05bCb16a50DaFE0526FB7b3941B81B1B74a7877e"
+          "2024-09-29": "0x05bCb16a50DaFE0526FB7b3941B81B1B74a7877e",
+          "2026-12-02": "0x9016F816255cc28235b6383923708C52518858f5"
         }
       },
       {
         "name": "BalanceFuseAaveV3Lido",
         "versions": {
           "2025-03-10": "0xE5a3958B24767b30f0f5d3F47A25cFB4c08c1053",
-          "2025-11-18": "0x6755249F348611a65FbABc6413FbD19eF3799B57"
+          "2025-11-18": "0x6755249F348611a65FbABc6413FbD19eF3799B57",
+          "2026-12-02": "0x398e1c33c0687f474F5Ca7379a2C0Af4F9AD204C"
         }
       },
       {
         "name": "BalanceFuseAaveV4",
         "versions": {
           "2026-08-21": "0x79B23f39dA8fe16b60A306232216845584Bb7f1A",
-          "2026-08-26": "0x018cc4747f53D394E9FB397d812fC74125d8f584"
+          "2026-08-26": "0x018cc4747f53D394E9FB397d812fC74125d8f584",
+          "2026-12-02": "0xa403993d22A1C9d1a4B98580A84e65524A61D5D9"
         }
       },
       {
@@ -1347,13 +1354,15 @@
       {
         "name": "BalanceFuseCompoundV3Usdc",
         "versions": {
-          "2024-09-29": "0x7070d0A706Bf79A1e6d12706b9a429b9D8099C8b"
+          "2024-09-29": "0x7070d0A706Bf79A1e6d12706b9a429b9D8099C8b",
+          "2026-12-02": "0x88978947B20388A2AC76aDbCB799f5D6f03F5E0C"
         }
       },
       {
         "name": "BalanceFuseCompoundV3Usdt",
         "versions": {
-          "2024-09-29": "0x9eF773720BbF05353b1D5e800E529315325A4481"
+          "2024-09-29": "0x9eF773720BbF05353b1D5e800E529315325A4481",
+          "2026-12-02": "0xB8a0fC10B49d6D608EdaCdf443d0F831Eca430d4"
         }
       },
       {
@@ -1371,104 +1380,121 @@
       {
         "name": "BalanceFuseErc20",
         "versions": {
-          "2025-01-16": "0x6cEBf3e3392D0860Ed174402884b941DCBB30654"
+          "2025-01-16": "0x6cEBf3e3392D0860Ed174402884b941DCBB30654",
+          "2026-12-02": "0x9Cb7d0f6C61ceD1d3373f2332F9Afc47D6b7c745"
         }
       },
       {
         "name": "BalanceFuseErc4626Market1",
         "versions": {
-          "2025-03-17": "0x2C10C36028C430f445a4bA9f7Dd096a5DcC75d5e"
+          "2025-03-17": "0x2C10C36028C430f445a4bA9f7Dd096a5DcC75d5e",
+          "2026-12-02": "0x6e86845A968f9a7ac5EAd0a763DAc063dFBa29e7"
         }
       },
       {
         "name": "BalanceFuseErc4626Market10",
         "versions": {
-          "2025-05-19": "0x19E332aBA9cd9387e9310C9645B0a4B03a6e7906"
+          "2025-05-19": "0x19E332aBA9cd9387e9310C9645B0a4B03a6e7906",
+          "2026-12-02": "0x88Ea28ddfBE8CFB0A120779C0dE0a60285E0A60c"
         }
       },
       {
         "name": "BalanceFuseErc4626Market11",
         "versions": {
-          "2025-05-19": "0xf3D20CA7e35687b159C2EA4C3876C89aFa27BF11"
+          "2025-05-19": "0xf3D20CA7e35687b159C2EA4C3876C89aFa27BF11",
+          "2026-12-02": "0x21F1C783C0a575df7a52068E5BD631E79f389913"
         }
       },
       {
         "name": "BalanceFuseErc4626Market12",
         "versions": {
-          "2025-05-19": "0x2E3266358674C8A54EaD81610C3C41033279E7Dd"
+          "2025-05-19": "0x2E3266358674C8A54EaD81610C3C41033279E7Dd",
+          "2026-12-02": "0x050FD30879675214752E8dCF6533B6A800D3ec38"
         }
       },
       {
         "name": "BalanceFuseErc4626Market13",
         "versions": {
-          "2025-05-19": "0xa72f8391D7c9F1991769b76858b8Ac54cCEE92CF"
+          "2025-05-19": "0xa72f8391D7c9F1991769b76858b8Ac54cCEE92CF",
+          "2026-12-02": "0xd3A05f6f9C050B99dbF9356b71279d13b9141F46"
         }
       },
       {
         "name": "BalanceFuseErc4626Market14",
         "versions": {
-          "2025-05-19": "0x1469e4f7C78805C48b550fC4F49e4e2995512ee8"
+          "2025-05-19": "0x1469e4f7C78805C48b550fC4F49e4e2995512ee8",
+          "2026-12-02": "0x4a487995412741cF60f7B2ED6b0Fb684886e3a3D"
         }
       },
       {
         "name": "BalanceFuseErc4626Market15",
         "versions": {
-          "2025-05-19": "0x5D4474A85b445671BD0d33Da944036D9522b9A9a"
+          "2025-05-19": "0x5D4474A85b445671BD0d33Da944036D9522b9A9a",
+          "2026-12-02": "0xC007BE06919dc6B22745021D5D8C378401c830fC"
         }
       },
       {
         "name": "BalanceFuseErc4626Market2",
         "versions": {
-          "2025-03-17": "0x933bfF1078fF1a0ca3b53dad00d7B1850aF8749b"
+          "2025-03-17": "0x933bfF1078fF1a0ca3b53dad00d7B1850aF8749b",
+          "2026-12-02": "0xbF401C9B3AB320f127d8FA163209d823ec05Aa6b"
         }
       },
       {
         "name": "BalanceFuseErc4626Market3",
         "versions": {
-          "2025-04-04": "0x318DC5D24bcC71bA0127A45e009B64BdBA0C2EdF"
+          "2025-04-04": "0x318DC5D24bcC71bA0127A45e009B64BdBA0C2EdF",
+          "2026-12-02": "0x2A4E0f37B0851cb8b43eD6E55EE2A917CBA1b97f"
         }
       },
       {
         "name": "BalanceFuseErc4626Market4",
         "versions": {
-          "2025-04-04": "0xF9a1F7147D04d569AF9f9E1b6b713935cA1308fe"
+          "2025-04-04": "0xF9a1F7147D04d569AF9f9E1b6b713935cA1308fe",
+          "2026-12-02": "0x5753c812A973421B4B583684A38d9155754D8ccb"
         }
       },
       {
         "name": "BalanceFuseErc4626Market5",
         "versions": {
-          "2025-04-04": "0x560c836581476a95B5adf65b1986fBa3cF7772f0"
+          "2025-04-04": "0x560c836581476a95B5adf65b1986fBa3cF7772f0",
+          "2026-12-02": "0xeEF1697DB3c20F3De809d01fbd2aD744dc1372C0"
         }
       },
       {
         "name": "BalanceFuseErc4626Market6",
         "versions": {
-          "2025-05-19": "0x8c8f2A5250d440BDf6aC21B097BE04B07CCe78aF"
+          "2025-05-19": "0x8c8f2A5250d440BDf6aC21B097BE04B07CCe78aF",
+          "2026-12-02": "0x25313dcfd0D4Cc1a41A01bbbDBbB27cd2fc116A6"
         }
       },
       {
         "name": "BalanceFuseErc4626Market7",
         "versions": {
-          "2025-05-19": "0x32971e61678B0A77A07425F617F83C6D5aeCf8e7"
+          "2025-05-19": "0x32971e61678B0A77A07425F617F83C6D5aeCf8e7",
+          "2026-12-02": "0x1f914d3d0FD0916704f13FE4a8aAF3a53c60aFB0"
         }
       },
       {
         "name": "BalanceFuseErc4626Market8",
         "versions": {
-          "2025-05-19": "0x10e2c21205c180654b8eEa5B75c3A51014CDb336"
+          "2025-05-19": "0x10e2c21205c180654b8eEa5B75c3A51014CDb336",
+          "2026-12-02": "0x3998563e0f2F9657fE584DD207435Ad893F15548"
         }
       },
       {
         "name": "BalanceFuseErc4626Market9",
         "versions": {
-          "2025-05-19": "0x806B55F731b0Bf5d32D9d14785743589ea23fb94"
+          "2025-05-19": "0x806B55F731b0Bf5d32D9d14785743589ea23fb94",
+          "2026-12-02": "0xA7627D6B99d7118F344097D4ED0D2EE41855a819"
         }
       },
       {
         "name": "BalanceFuseEulerV2",
         "versions": {
           "2024-11-26": "0xA607855Ec4881B5F25711d1404E0CddeAdEEacdC",
-          "2025-07-01": "0xAE9a37DD9229687662834e6696e396e7837BAABD"
+          "2025-07-01": "0xAE9a37DD9229687662834e6696e396e7837BAABD",
+          "2026-12-02": "0x7AFb93c46d2536a5159Ac28b60137654d1e1cA4D"
         }
       },
       {
@@ -1480,25 +1506,29 @@
       {
         "name": "BalanceFuseFluidInstadappPoolFToken",
         "versions": {
-          "2024-09-29": "0xA0777a5b44D36eE425DC0Ca828549f06E40E0cEE"
+          "2024-09-29": "0xA0777a5b44D36eE425DC0Ca828549f06E40E0cEE",
+          "2026-12-02": "0x5eFa480123E1AE4Ea1FB59966FCcF172De16e64F"
         }
       },
       {
         "name": "BalanceFuseFluidInstadappStakingRewardsFToken",
         "versions": {
-          "2024-09-29": "0xE9d0e294A0524962c43eEDFA935F1E8112A16AbA"
+          "2024-09-29": "0xE9d0e294A0524962c43eEDFA935F1E8112A16AbA",
+          "2026-12-02": "0x37bc23A97F44F3D9f8824A4D27dD0832C9A85B6B"
         }
       },
       {
         "name": "BalanceFuseGearboxV3DToken",
         "versions": {
-          "2024-09-29": "0xE1FD88a76e95dd735c6dda45b2ABA9E5fFA9a7F3"
+          "2024-09-29": "0xE1FD88a76e95dd735c6dda45b2ABA9E5fFA9a7F3",
+          "2026-12-02": "0x12B38f5C204A26E22F382377f15D719998A41939"
         }
       },
       {
         "name": "BalanceFuseGearboxV3FarmDToken",
         "versions": {
-          "2024-09-29": "0xE88982097ECdF1dcFC4D500e3392Ee0eb70B45f2"
+          "2024-09-29": "0xE88982097ECdF1dcFC4D500e3392Ee0eb70B45f2",
+          "2026-12-02": "0x62884d55913Ad019dFc7655bf853207F5f9199c4"
         }
       },
       {
@@ -1517,13 +1547,15 @@
       {
         "name": "BalanceFuseMetaMorphoMarket0001",
         "versions": {
-          "2024-12-12": "0xCb6BB5ab51cDc6EFB3B81C84f252Cfe6bFbA6566"
+          "2024-12-12": "0xCb6BB5ab51cDc6EFB3B81C84f252Cfe6bFbA6566",
+          "2026-12-02": "0xa82347Ac176166cdec82C304AE18008D41870Ae8"
         }
       },
       {
         "name": "BalanceFuseMorpho",
         "versions": {
-          "2024-09-29": "0x0aD1776B9319a03216A44AbA0242cC0Bc7e3CaC3"
+          "2024-09-29": "0x0aD1776B9319a03216A44AbA0242cC0Bc7e3CaC3",
+          "2026-12-02": "0x27a1cdedE977b2101F3dc2C30Fd16E1572ded18f"
         }
       },
       {
@@ -1547,13 +1579,15 @@
       {
         "name": "BalanceFuseSpark",
         "versions": {
-          "2024-09-29": "0xb3ca07c9c10374D51046F94e5547a2C501DA0ab4"
+          "2024-09-29": "0xb3ca07c9c10374D51046F94e5547a2C501DA0ab4",
+          "2026-12-02": "0xFE9F1e642E2011823B44f9A4e296289A45C4cFcB"
         }
       },
       {
         "name": "BalanceFuseSwapPositionsUniswapV3",
         "versions": {
-          "2026-03-18": "0x76e06A26483A625ed5816D378836644F8C6CDC46"
+          "2026-03-18": "0x76e06A26483A625ed5816D378836644F8C6CDC46",
+          "2026-12-02": "0x28F0b20449910305463E62508Cc0B19Eae46C5e0"
         }
       },
       {
@@ -1595,13 +1629,15 @@
       {
         "name": "BorrowFuseAaveV3",
         "versions": {
-          "2025-05-27": "0x820D879Ef89356B93A7c71ADDBf45c40a0dDE453"
+          "2025-05-27": "0x820D879Ef89356B93A7c71ADDBf45c40a0dDE453",
+          "2026-12-02": "0x2826240d465b0C807D5941aFa274CCa0B3b7CAf3"
         }
       },
       {
         "name": "BorrowFuseAaveV3Lido",
         "versions": {
-          "2025-03-10": "0xF020b954e02D8B8419cF5625D4371F16a678d884"
+          "2025-03-10": "0xF020b954e02D8B8419cF5625D4371F16a678d884",
+          "2026-12-02": "0x468D4C790012654662a472dBE8788735F87d01F2"
         }
       },
       {
@@ -1627,13 +1663,15 @@
         "name": "BorrowFuseEulerV2",
         "versions": {
           "2024-11-26": "0x20c782C94800d709541660E322035785c89E32C2",
-          "2025-07-01": "0x6B339a926328B9a5A5705fD051aA5028D9f7f2F6"
+          "2025-07-01": "0x6B339a926328B9a5A5705fD051aA5028D9f7f2F6",
+          "2026-12-02": "0xdB9C635F44D6Ea22ADCBa235Eb8F1d131dFE04B4"
         }
       },
       {
         "name": "BorrowFuseMorpho",
         "versions": {
-          "2025-01-16": "0x9981e75b7254fD268C9182631Bf89C86101359d6"
+          "2025-01-16": "0x9981e75b7254fD268C9182631Bf89C86101359d6",
+          "2026-12-02": "0x4310eB823393CaB58160b6A39D4D528594411a54"
         }
       },
       {
@@ -1647,6 +1685,18 @@
         "versions": {
           "2026-04-02": "0x6DebD98329d826bA79b6Fd9B14cC718D1720D0bE",
           "2026-11-03": "0x415eC245a02B1bcf39db342D3E4693c60A2b6027"
+        }
+      },
+      {
+        "name": "CcipCrosschainCommandFuse",
+        "versions": {
+          "2026-12-02": "0x2E50F57e80a0F63d8FdFFF0D32f9bd034EB8642D"
+        }
+      },
+      {
+        "name": "CcipCrosschainSupplyFuse",
+        "versions": {
+          "2026-12-02": "0xd5488063db3097A62C5D918a7A75f249BDCc36F9"
         }
       },
       {
@@ -1696,13 +1746,15 @@
         "name": "CollateralFuseEulerV2",
         "versions": {
           "2024-11-26": "0xF58d96142A6AbBeE5cB2f2eDe750Aa7429672618",
-          "2025-07-01": "0x07d80997d57AD9489a4c48f6134dF91822e36514"
+          "2025-07-01": "0x07d80997d57AD9489a4c48f6134dF91822e36514",
+          "2026-12-02": "0xdD321094f74DcEa18E4f8c4b977ce855D26cf15b"
         }
       },
       {
         "name": "CollateralFuseMorpho",
         "versions": {
-          "2025-01-16": "0xE1aA89eb42C23f292cDa1544566F6EBeE3a67EED"
+          "2025-01-16": "0xE1aA89eb42C23f292cDa1544566F6EBeE3a67EED",
+          "2026-12-02": "0xfda2872dA9661C939f84c0A006c53ee05aFF7c46"
         }
       },
       {
@@ -1720,26 +1772,42 @@
       {
         "name": "ConfigureInstantWithdrawalFuse",
         "versions": {
-          "2025-09-30": "0xd58F0EF796618F09f7fc6e63c25fae25CEB33799"
+          "2025-09-30": "0xd58F0EF796618F09f7fc6e63c25fae25CEB33799",
+          "2026-12-02": "0x938a45481F4D5e5c883Ab436d2a99034d6ff35D0"
         }
       },
       {
         "name": "ControllerFuseEulerV2",
         "versions": {
           "2024-11-26": "0x4DcA6Fd6f153EE18602ac77B4396070476ec6c25",
-          "2025-07-01": "0x4bFEa07593844155c0BD5ee656cE54e864cA9B55"
+          "2025-07-01": "0x4bFEa07593844155c0BD5ee656cE54e864cA9B55",
+          "2026-12-02": "0x8D878294c3AD0F3a0ED12D0DA76b474854bd7433"
+        }
+      },
+      {
+        "name": "CrosschainBalanceFuse",
+        "versions": {
+          "2026-12-02": "0x091f30114dC270a18013557a41F5F25889369c80"
+        }
+      },
+      {
+        "name": "CrosschainClaimFuse",
+        "versions": {
+          "2026-12-02": "0xf4Ef4320fABd270Fdf10dC0d115587F66B7F8445"
         }
       },
       {
         "name": "CurveStableswapNGSingleSideBalanceFuse",
         "versions": {
-          "2026-02-13": "0x2Db6eE136c0532e8E04e60A25e81A680cF184F6b"
+          "2026-02-13": "0x2Db6eE136c0532e8E04e60A25e81A680cF184F6b",
+          "2026-12-02": "0x2c62A92776FDC8D846A212a13544B852864C733A"
         }
       },
       {
         "name": "CurveStableswapNGSingleSideSupplyFuse",
         "versions": {
-          "2026-02-13": "0xfCB0b631e82f80aF729aADE3ca3A58374A18293A"
+          "2026-02-13": "0xfCB0b631e82f80aF729aADE3ca3A58374A18293A",
+          "2026-12-02": "0x8294f271049435cEE21cb452b9460060c82f5706"
         }
       },
       {
@@ -1763,44 +1831,51 @@
       {
         "name": "EbisuZapperBalanceFuse",
         "versions": {
-          "2025-11-25": "0xb3a7F15034d664fA295B472732BFfC6953eEFb33"
+          "2025-11-25": "0xb3a7F15034d664fA295B472732BFfC6953eEFb33",
+          "2026-12-02": "0xC500169BA122434d67C7ec4412Cca77E33Ce8bb4"
         }
       },
       {
         "name": "EbisuZapperCreateFuse",
         "versions": {
           "2025-11-25": "0x586a819AAd974F6EF49E2bD425a7526F3f2551F4",
-          "2025-12-23": "0x1Aba4764dDE4Ae6D29C97aE3A20A95267a37069e"
+          "2025-12-23": "0x1Aba4764dDE4Ae6D29C97aE3A20A95267a37069e",
+          "2026-12-02": "0xb5Ed50c6eA70cef7101d31e5711F03F8F1BA2DdA"
         }
       },
       {
         "name": "EbisuZapperLeverModifyFuse",
         "versions": {
-          "2025-11-25": "0xA3BabE2e9A1fdA1350B76EB77C40Dd394c836102"
+          "2025-11-25": "0xA3BabE2e9A1fdA1350B76EB77C40Dd394c836102",
+          "2026-12-02": "0x87EcfEfffcC7cf25D8BCa793260Bc501a50d8204"
         }
       },
       {
         "name": "EulerV2BatchFuse",
         "versions": {
-          "2026-02-23": "0x45F3bf4F5318D9683357fA8f9f4442263F7DdA6F"
+          "2026-02-23": "0x45F3bf4F5318D9683357fA8f9f4442263F7DdA6F",
+          "2026-12-02": "0x449C603eD1a46ff85074Ae299D0ba03A482DfBba"
         }
       },
       {
         "name": "ExternalStateBalanceFuse",
         "versions": {
-          "2026-08-13": "0x30DE3D8e37C55568653A94102080ea0e822AadD7"
+          "2026-08-13": "0x30DE3D8e37C55568653A94102080ea0e822AadD7",
+          "2026-12-02": "0x4b7A78B3466BfaBc091B31deE197b6704E57C4D8"
         }
       },
       {
         "name": "ExternalStateOperationFuse",
         "versions": {
-          "2026-08-13": "0x18856A47C4D8124Ec42Ad7e1Bd82970d63dfa68c"
+          "2026-08-13": "0x18856A47C4D8124Ec42Ad7e1Bd82970d63dfa68c",
+          "2026-12-02": "0x453179864B44CeC750803E6b809a85C5700Aaf61"
         }
       },
       {
         "name": "ExternalStateRescueFuse",
         "versions": {
-          "2026-08-13": "0xE07e04F2844125c5a30A7B9FF77cB51bbBD4C6c2"
+          "2026-08-13": "0xE07e04F2844125c5a30A7B9FF77cB51bbBD4C6c2",
+          "2026-12-02": "0xd0A22C137130853F3e5F86Dd3FA9Ab2b759C5031"
         }
       },
       {
@@ -1812,31 +1887,36 @@
       {
         "name": "FlashloanFuseMorpho",
         "versions": {
-          "2025-01-16": "0x9185033e24dB36407b9b1A1886Cb47B9533433DE"
+          "2025-01-16": "0x9185033e24dB36407b9b1A1886Cb47B9533433DE",
+          "2026-12-02": "0x4a6E3F7305A331ff85359e2A3e45c42ED9db52aC"
         }
       },
       {
         "name": "FuseHarvestDoHardWork",
         "versions": {
-          "2025-06-02": "0xDA45fe8099358bba400554c9b640170246B43e50"
+          "2025-06-02": "0xDA45fe8099358bba400554c9b640170246B43e50",
+          "2026-12-02": "0x8F9a62762BcAB86ae15555991c44827633E4e20F"
         }
       },
       {
         "name": "FusePendleRedeemPtAfterMaturity",
         "versions": {
-          "2025-03-25": "0x40430a509188b71BdA9a0c06b132e978Ea2015BE"
+          "2025-03-25": "0x40430a509188b71BdA9a0c06b132e978Ea2015BE",
+          "2026-12-02": "0x91dD77e8b6D9D8AfB744182206e10ae3FD0bA6D1"
         }
       },
       {
         "name": "FusePendleSwapPt",
         "versions": {
-          "2025-04-04": "0xEEA3812B60ca4c6D0e2672a865bf7217eCd49f95"
+          "2025-04-04": "0xEEA3812B60ca4c6D0e2672a865bf7217eCd49f95",
+          "2026-12-02": "0xff20709F5b05F332C87Ab889fB56E319f0331242"
         }
       },
       {
         "name": "FuseRedeemFromRequestPlasmaVaultMarket1",
         "versions": {
-          "2025-03-25": "0x906Af6A42079AdAF1aBD92F924a5d4263653AF0d"
+          "2025-03-25": "0x906Af6A42079AdAF1aBD92F924a5d4263653AF0d",
+          "2026-12-02": "0x91073243cb53953dE6A00bd8f97C85dECdc3F1c3"
         }
       },
       {
@@ -1848,7 +1928,8 @@
       {
         "name": "FuseRequestSharesPlasmaVaultV2",
         "versions": {
-          "2026-04-02": "0xD966e091Fd435b82D20952A0F4243B2786b5E379"
+          "2026-04-02": "0xD966e091Fd435b82D20952A0F4243B2786b5E379",
+          "2026-12-02": "0x624521C8c6adaDd8F325060917C02B41fE0038c7"
         }
       },
       {
@@ -1905,31 +1986,36 @@
           "2026-02-23": "0x99bc0136Ba3cC8D1a920E68eADff4fd899Bec386",
           "2026-02-24": "0x9AA21e5101279229a02326E411dAfcBd48ba6DB1",
           "2026-03-04": "0x27Cc565483238DA3884D6031374E5feE3D6F571b",
-          "2026-04-02": "0xadBf5B4739055B09440cd46c177D3f5B0d5E571F"
+          "2026-04-02": "0xadBf5B4739055B09440cd46c177D3f5B0d5E571F",
+          "2026-12-02": "0x533019c75240C82d6D24b5afe53eB70A913f39eF"
         }
       },
       {
         "name": "ModifyPositionFuseUniswapV4",
         "versions": {
-          "2026-08-03": "0x8Ff33d99A25B448387DCcad4Ed61C61b40C19815"
+          "2026-08-03": "0x8Ff33d99A25B448387DCcad4Ed61C61b40C19815",
+          "2026-12-02": "0x42e9620728eBb9902114b7F484aA5D46Ac48A8C6"
         }
       },
       {
         "name": "ModifyPositionSwapFuseUniswapV3",
         "versions": {
-          "2026-03-18": "0xef0285fAA4BDb749CBFd3b1FcB4f61500307D8d4"
+          "2026-03-18": "0xef0285fAA4BDb749CBFd3b1FcB4f61500307D8d4",
+          "2026-12-02": "0x70c75b5E61FaE7950F414bD55EaB4f1e44f9474a"
         }
       },
       {
         "name": "NapierCollectFuse",
         "versions": {
-          "2026-03-04": "0x957BEAc5216D4556821B2D441C1e70f73B8A8Dba"
+          "2026-03-04": "0x957BEAc5216D4556821B2D441C1e70f73B8A8Dba",
+          "2026-12-02": "0xAA873D5e32ea3E01495c049B6aF69589951ae295"
         }
       },
       {
         "name": "NapierCombineFuse",
         "versions": {
-          "2026-03-04": "0x1e17d11750E11B4a179b56595167a3e7b46C2154"
+          "2026-03-04": "0x1e17d11750E11B4a179b56595167a3e7b46C2154",
+          "2026-12-02": "0x4f64db442F0082a9B46D56a3627a062ff212cde0"
         }
       },
       {
@@ -1947,7 +2033,8 @@
       {
         "name": "NapierSupplyFuse",
         "versions": {
-          "2026-03-04": "0x5BebfB72D40df444603c041c0179B6d921882F1A"
+          "2026-03-04": "0x5BebfB72D40df444603c041c0179B6d921882F1A",
+          "2026-12-02": "0xE6019D656c503550DA59b7A8294aE1013Ee3547c"
         }
       },
       {
@@ -1965,7 +2052,8 @@
       {
         "name": "NapierZapDepositFuse",
         "versions": {
-          "2026-03-04": "0xE067Eb9E64470b5707B305C4925671DFA50e7C67"
+          "2026-03-04": "0xE067Eb9E64470b5707B305C4925671DFA50e7C67",
+          "2026-12-02": "0x3936Fef209EC09Da133cf4B1e54b9F708E5b8B04"
         }
       },
       {
@@ -1977,13 +2065,15 @@
       {
         "name": "NewPositionSwapFuseUniswapV3",
         "versions": {
-          "2026-03-18": "0xe096501052d741DA5483bD2a6cCc93a4CDf879cd"
+          "2026-03-18": "0xe096501052d741DA5483bD2a6cCc93a4CDf879cd",
+          "2026-12-02": "0x2e6a9F12Ce43D1BB3568981688Dddb6fc0A99AAF"
         }
       },
       {
         "name": "OdosSwapperFuse",
         "versions": {
-          "2026-01-29": "0xC13F3Fd20556A595990C35612E9e5c1C071Cb691"
+          "2026-01-29": "0xC13F3Fd20556A595990C35612E9e5c1C071Cb691",
+          "2026-12-02": "0xaC820C99384FA5393790D731D01c3Bc5768aFb7d"
         }
       },
       {
@@ -2003,68 +2093,79 @@
       {
         "name": "SiloV2BalanceFuse",
         "versions": {
-          "2025-09-30": "0x086acA94AA413932C6ac5e09b863AC2Cbe17998f"
+          "2025-09-30": "0x086acA94AA413932C6ac5e09b863AC2Cbe17998f",
+          "2026-12-02": "0xa5BB0d9249de446e4f4E1be390736442aaD90ea5"
         }
       },
       {
         "name": "SiloV2BorrowFuse",
         "versions": {
-          "2025-09-30": "0x1D24B8d16d87a570e8539c2849A23Bbc5F13005B"
+          "2025-09-30": "0x1D24B8d16d87a570e8539c2849A23Bbc5F13005B",
+          "2026-12-02": "0x86aDE503bcE959b3c4ebe8720D17e6cd1d67AE08"
         }
       },
       {
         "name": "SiloV2SupplyBorrowableCollateralFuse",
         "versions": {
-          "2025-09-30": "0xb3d5c1b8D512bd41d845817f84E4Ea29bF038fb5"
+          "2025-09-30": "0xb3d5c1b8D512bd41d845817f84E4Ea29bF038fb5",
+          "2026-12-02": "0xcF3D606b1057a1a50B239C58F0952A84FcD607E9"
         }
       },
       {
         "name": "SiloV2SupplyNonBorrowableCollateralFuse",
         "versions": {
-          "2025-09-30": "0x897d96A7C91e2F1B8213f240CaD031f9acdEfA56"
+          "2025-09-30": "0x897d96A7C91e2F1B8213f240CaD031f9acdEfA56",
+          "2026-12-02": "0xBeFdf548AD4E57598E14Eb05b65d6D1B0b0912E9"
         }
       },
       {
         "name": "SparkLendBorrowFuse",
         "versions": {
-          "2026-02-07": "0xE3aBaE104B259c523f022a880AD4a73ea8DE4c5e"
+          "2026-02-07": "0xE3aBaE104B259c523f022a880AD4a73ea8DE4c5e",
+          "2026-12-02": "0x24f744811ba04AddFb31a202d124793c59EE54eD"
         }
       },
       {
         "name": "SparkLendCollateralFuse",
         "versions": {
-          "2026-02-07": "0xACba93fAFc6886694583D20752D20Fb312d1cE46"
+          "2026-02-07": "0xACba93fAFc6886694583D20752D20Fb312d1cE46",
+          "2026-12-02": "0x934f35C1eBd81834eb89C97178eB3D6bd0CbC696"
         }
       },
       {
         "name": "SparkLendSupplyFuse",
         "versions": {
-          "2026-02-07": "0x81DD10690E5690177F052b1b74c3070734831106"
+          "2026-02-07": "0x81DD10690E5690177F052b1b74c3070734831106",
+          "2026-12-02": "0xEB3ed46347278E6c345652C74ea6c51e7ab97F19"
         }
       },
       {
         "name": "SparkLendWithPriceOracleMiddlewareBalanceFuse",
         "versions": {
-          "2026-02-07": "0x05397aDb7A0B596DF88BCa2b06c0cbfB28e5222d"
+          "2026-02-07": "0x05397aDb7A0B596DF88BCa2b06c0cbfB28e5222d",
+          "2026-12-02": "0x6D58D60e89299F46982bD640978AA4660345609F"
         }
       },
       {
         "name": "StEthWrapperFuse",
         "versions": {
           "2025-08-10": "0xab97e49fcB752f7713090814199b4458b4Ea1bAd",
-          "2025-11-25": "0x176F645b837663F4aF2579f37059bdC22EE69584"
+          "2025-11-25": "0x176F645b837663F4aF2579f37059bdC22EE69584",
+          "2026-12-02": "0x8A78797412407f33cFE3026cFbCfb73C2b27c4d2"
         }
       },
       {
         "name": "StabilityPoolFuseLiquity",
         "versions": {
-          "2025-07-15": "0x5f0E7454F0AF81141806ec3B31D972401Bae3Edb"
+          "2025-07-15": "0x5f0E7454F0AF81141806ec3B31D972401Bae3Edb",
+          "2026-12-02": "0xFCD0005be4c7A35FDB1092E81B8B256487563CdF"
         }
       },
       {
         "name": "StakeDaoV2BalanceFuse",
         "versions": {
-          "2025-10-30": "0x0c59d9Cd3859673EDC70b0BcF66E2715831C3816"
+          "2025-10-30": "0x0c59d9Cd3859673EDC70b0BcF66E2715831C3816",
+          "2026-12-02": "0xc1cfaC2bbbe43bf03Ac06490Cf7c0A23B7EEe46f"
         }
       },
       {
@@ -2076,14 +2177,16 @@
       {
         "name": "StakeDaoV2SupplyFuse",
         "versions": {
-          "2025-10-30": "0x5Be6e757763A3b7106D211dF5017823366cE3C1e"
+          "2025-10-30": "0x5Be6e757763A3b7106D211dF5017823366cE3C1e",
+          "2026-12-02": "0x93C57a90553b2D16283049545df7623dbC1f4713"
         }
       },
       {
         "name": "SupplyFuseAaveV3",
         "versions": {
           "2024-09-29": "0x465D639EB964158beE11f35E8fc23f704EC936a2",
-          "2025-08-10": "0x7b3957B38b1c91057755D71701247905b48D6063"
+          "2025-08-10": "0x7b3957B38b1c91057755D71701247905b48D6063",
+          "2026-12-02": "0xC41dC9cb578f45Dd1903882fa4749619854890C1"
         }
       },
       {
@@ -2091,138 +2194,158 @@
         "versions": {
           "2025-03-10": "0x09791C53218010eE59464386F6a3B9D656490d60",
           "2025-08-10": "0x02956820074400138a4602d35ee1b7f3886EeC1e",
-          "2026-03-24": "0x05c090ffB794abcAc1d0EFa8ebf321E862b75f66"
+          "2026-03-24": "0x05c090ffB794abcAc1d0EFa8ebf321E862b75f66",
+          "2026-12-02": "0xc101B49169773A30a2CA41AA45aBdF85D1E49Ce2"
         }
       },
       {
         "name": "SupplyFuseAaveV4",
         "versions": {
           "2026-08-21": "0x652813B390359f20789f7B399e692318b1b6F3Fc",
-          "2026-08-26": "0x63F8d451a5FF060fCC0EA0D53B5B2870c0D05790"
+          "2026-08-26": "0x63F8d451a5FF060fCC0EA0D53B5B2870c0D05790",
+          "2026-12-02": "0xF9a14E0f96bdAa0fC918C31466A2bF0AB8F1bdeE"
         }
       },
       {
         "name": "SupplyFuseCompoundV3InstitutionalUsdc",
         "versions": {
-          "2026-11-04": "0xe7CaDa548534973b9d6A4124bBC476b586d1b3e4"
+          "2026-11-04": "0xe7CaDa548534973b9d6A4124bBC476b586d1b3e4",
+          "2026-12-02": "0x911656B6f609F6AbfC3fB56d0Cb460454462B6B7"
         }
       },
       {
         "name": "SupplyFuseCompoundV3Usdc",
         "versions": {
           "2024-09-29": "0x00A220F09C1CF5f549C98Fa37C837aed54aBA26c",
-          "2026-09-17": "0x46DfC76C2673462c1ceecFAf3061Ac354e371e98"
+          "2026-09-17": "0x46DfC76C2673462c1ceecFAf3061Ac354e371e98",
+          "2026-12-02": "0x4a632a7D1F68667B051eF3f66938eAd2a9ec1E9F"
         }
       },
       {
         "name": "SupplyFuseCompoundV3Usdt",
         "versions": {
-          "2024-09-29": "0x4f35094b049e4aa0eA98CfA00fA55f30B12aaF29"
+          "2024-09-29": "0x4f35094b049e4aa0eA98CfA00fA55f30B12aaF29",
+          "2026-12-02": "0xa09De26170f6Cd48317b48B69021D9448a59FAF1"
         }
       },
       {
         "name": "SupplyFuseErc4626Market1",
         "versions": {
           "2025-03-17": "0x12FD0EE183c85940CAedd4877f5d3Fc637515870",
-          "2026-09-14": "0x5e32f634157b94Feb5E004C2efa899Bb28f01999"
+          "2026-09-14": "0x5e32f634157b94Feb5E004C2efa899Bb28f01999",
+          "2026-12-02": "0xdf50F50C2757D3757417103774B944781841d408"
         }
       },
       {
         "name": "SupplyFuseErc4626Market10",
         "versions": {
           "2025-05-19": "0x01D4fa645F3B98Fc9D870Dd687dE3665F0D45CDf",
-          "2026-09-14": "0x886361d6eF54Df4E86F265BcEe5e9E73773bf095"
+          "2026-09-14": "0x886361d6eF54Df4E86F265BcEe5e9E73773bf095",
+          "2026-12-02": "0xEf3002ECCB47699641c1cb3c00A1D74a346a69bC"
         }
       },
       {
         "name": "SupplyFuseErc4626Market11",
         "versions": {
           "2025-05-19": "0x6b9489369015233e049F548cE6C0deDcf17BFb90",
-          "2026-09-14": "0x22E9F540c92a0dee0F7A83E1a868Df8d01D3A02e"
+          "2026-09-14": "0x22E9F540c92a0dee0F7A83E1a868Df8d01D3A02e",
+          "2026-12-02": "0x43B3F93138c61531bAe9fdDff88cB5A4CFC88b61"
         }
       },
       {
         "name": "SupplyFuseErc4626Market12",
         "versions": {
           "2025-05-19": "0xf16119e669C1fB8264DFFD92EcB1AB592f73D8e3",
-          "2026-09-14": "0x30355D36f845CAe42f6f7BB2dE7BA85DfB3D9b87"
+          "2026-09-14": "0x30355D36f845CAe42f6f7BB2dE7BA85DfB3D9b87",
+          "2026-12-02": "0xd6438BAE8006976Cc9100083Fe9a957DC58Ff6bA"
         }
       },
       {
         "name": "SupplyFuseErc4626Market13",
         "versions": {
           "2025-05-19": "0x970b4f5522685D4826eceb0377B3DdBF12836dFd",
-          "2026-09-14": "0x22632982F57155d4b7D5dbC1d5827e5719b27AD1"
+          "2026-09-14": "0x22632982F57155d4b7D5dbC1d5827e5719b27AD1",
+          "2026-12-02": "0x4Fef6152A0B5f7F54f991edDf79Fe45C939692dd"
         }
       },
       {
         "name": "SupplyFuseErc4626Market14",
         "versions": {
           "2025-05-19": "0xD6Fa88B765846615cE14d9a444e0cB350043b783",
-          "2026-09-14": "0x922406d8F83d92E5eAf9b95f8A0297F2EC4e481D"
+          "2026-09-14": "0x922406d8F83d92E5eAf9b95f8A0297F2EC4e481D",
+          "2026-12-02": "0x66Bc621fB0BCf3623615a63B33735ab182896AE9"
         }
       },
       {
         "name": "SupplyFuseErc4626Market15",
         "versions": {
           "2025-05-19": "0x361Baf77C94f4504691d9f3C463f9950591C9434",
-          "2026-09-14": "0x7cEAc6579C7DeB0D3768383884aCd1e9BFFC6BF4"
+          "2026-09-14": "0x7cEAc6579C7DeB0D3768383884aCd1e9BFFC6BF4",
+          "2026-12-02": "0xc95d5F4616186c16a238915eca3B75A6a1574E7A"
         }
       },
       {
         "name": "SupplyFuseErc4626Market2",
         "versions": {
           "2025-03-17": "0x83Be46881AaeBA80B3d647e08a47301Db2e4E754",
-          "2026-09-14": "0xeAcf9ccD2ebb4a2eA2224B162D795E5DEBF85153"
+          "2026-09-14": "0xeAcf9ccD2ebb4a2eA2224B162D795E5DEBF85153",
+          "2026-12-02": "0x56E11E5AEEE3ecfc95e54ec25F5B5107B0eDebA7"
         }
       },
       {
         "name": "SupplyFuseErc4626Market3",
         "versions": {
           "2025-04-04": "0x53ecC250d70C9F8B88edb817a9097c6caAC81a6B",
-          "2026-09-14": "0x006F514f031a55488D4E19842424542C8aC8d21e"
+          "2026-09-14": "0x006F514f031a55488D4E19842424542C8aC8d21e",
+          "2026-12-02": "0x803D105FB3Ae0d430c91B4e54177Be7139D48324"
         }
       },
       {
         "name": "SupplyFuseErc4626Market4",
         "versions": {
           "2025-04-04": "0x06B53AF012499D6429741B9D53e868Fd89a5D3B2",
-          "2026-09-14": "0x59b57431Fb7EA6862d3BaE08E12d50435a442D58"
+          "2026-09-14": "0x59b57431Fb7EA6862d3BaE08E12d50435a442D58",
+          "2026-12-02": "0xE7b25172B862e635965a817C4a1CdC8bB8151aa7"
         }
       },
       {
         "name": "SupplyFuseErc4626Market5",
         "versions": {
           "2025-04-04": "0x59E58D1a800426dF9FDdDdbd248da0ACC4D38F89",
-          "2026-09-14": "0xB7E947E4d7a7FEf871fC64549f94A5E82E62aE82"
+          "2026-09-14": "0xB7E947E4d7a7FEf871fC64549f94A5E82E62aE82",
+          "2026-12-02": "0x8BA8c762798c28CF13E962A363A9860CB0B2e5a1"
         }
       },
       {
         "name": "SupplyFuseErc4626Market6",
         "versions": {
           "2025-05-19": "0xf492E277D6D6E051f9871E66bADFd089fB7BF5E7",
-          "2026-09-14": "0xE160A75bCA47bcA771B91565BD16b498299eF454"
+          "2026-09-14": "0xE160A75bCA47bcA771B91565BD16b498299eF454",
+          "2026-12-02": "0xA5885fA4551C3329c6FbF7b51a9e4De337E6f36d"
         }
       },
       {
         "name": "SupplyFuseErc4626Market7",
         "versions": {
           "2025-05-19": "0x87E3b7C430368eb4684ef622baE0D4c8C0cd590B",
-          "2026-09-14": "0x47e8DC81792173f5f6148081B2344E38C7A5bb3C"
+          "2026-09-14": "0x47e8DC81792173f5f6148081B2344E38C7A5bb3C",
+          "2026-12-02": "0xb3477FA7271682bFB77d76B6dD379115eD9bb3ca"
         }
       },
       {
         "name": "SupplyFuseErc4626Market8",
         "versions": {
           "2025-05-19": "0xbD8a194d188Bc27A050f271a923459cAB847CA9F",
-          "2026-09-14": "0xBA1857457790eE06043e5871D6606FC31F42BfEA"
+          "2026-09-14": "0xBA1857457790eE06043e5871D6606FC31F42BfEA",
+          "2026-12-02": "0x84A091092731FD1f0D34CF78A501B42Cc36E64fC"
         }
       },
       {
         "name": "SupplyFuseErc4626Market9",
         "versions": {
           "2025-05-19": "0x62679B25956d525703c810a6c13e2324312649e8",
-          "2026-09-14": "0xEa3a83f515b47c263bd387b60061F74A0FE8DB08"
+          "2026-09-14": "0xEa3a83f515b47c263bd387b60061F74A0FE8DB08",
+          "2026-12-02": "0xDCF4F5Fe3153FA90D04d41B5BB0B72784f620342"
         }
       },
       {
@@ -2230,85 +2353,99 @@
         "versions": {
           "2024-11-26": "0x225D3e01d3Ba0DdF904E1Fbb46256f7D3A7e7bF0",
           "2025-07-01": "0xDd33b4b6b9A7aA6fcC5F1D1c8ebB649A796Fd5B5",
-          "2026-01-16": "0x9425Cc51E61F04942008B7cAFf129C2c6e57F217"
+          "2026-01-16": "0x9425Cc51E61F04942008B7cAFf129C2c6e57F217",
+          "2026-12-02": "0xCe280e8F4FA9de204db5Da8130f12145d5483Ba3"
         }
       },
       {
         "name": "SupplyFuseFluidInstadappPoolFToken",
         "versions": {
-          "2024-09-29": "0xe49207496BB2Cf8C3D4FDadcad8e5f72E780B4Ae"
+          "2024-09-29": "0xe49207496BB2Cf8C3D4FDadcad8e5f72E780B4Ae",
+          "2026-12-02": "0xc397cb4ea56764A9757cBB2992725D913Cf6359a"
         }
       },
       {
         "name": "SupplyFuseFluidInstadappStakingRewardsFToken",
         "versions": {
-          "2024-09-29": "0xa613249EF6D0C3dF83d0593abb63e0638d1d590F"
+          "2024-09-29": "0xa613249EF6D0C3dF83d0593abb63e0638d1d590F",
+          "2026-12-02": "0xCc9484EdD126B55C08804EA9C746841354ff7a51"
         }
       },
       {
         "name": "SupplyFuseGearboxV3DToken",
         "versions": {
-          "2024-09-29": "0x95acDF1C8f4447E655a097aEa3F92FB15035485D"
+          "2024-09-29": "0x95acDF1C8f4447E655a097aEa3F92FB15035485D",
+          "2026-12-02": "0xCe41d915D0FcE171B85F1BEee0D994a346872609"
         }
       },
       {
         "name": "SupplyFuseGearboxV3FarmDToken",
         "versions": {
-          "2024-09-29": "0xF6016A183745C86Dd584488c9E75c00BBD61C34E"
+          "2024-09-29": "0xF6016A183745C86Dd584488c9E75c00BBD61C34E",
+          "2026-12-02": "0x7E570536944266710DAA5f5Fc21EFdD46a731B50"
         }
       },
       {
         "name": "SupplyFuseMetaMorphoMarket0001",
         "versions": {
-          "2024-12-12": "0x5E58D1f3c9155c74fC43dbBd0157ef49BaFA6A88"
+          "2024-12-12": "0x5E58D1f3c9155c74fC43dbBd0157ef49BaFA6A88",
+          "2026-12-02": "0xde45b22B84caa02a92ff72250BfC6545BEd879E0"
         }
       },
       {
         "name": "SupplyFuseMorpho",
         "versions": {
-          "2024-09-29": "0xD08Cb606CEe700628E55b0B0159Ad65421E6c8Df"
+          "2024-09-29": "0xD08Cb606CEe700628E55b0B0159Ad65421E6c8Df",
+          "2026-12-02": "0xC5660589Eb7a24be23F8A564818CA1eAf9712ef3"
         }
       },
       {
         "name": "SupplyFuseMorphoLiquidityInMarkets",
         "versions": {
-          "2025-12-19": "0x3a017de24585b2C8cAbfCca6ef8248c394DDb138"
+          "2025-12-19": "0x3a017de24585b2C8cAbfCca6ef8248c394DDb138",
+          "2026-12-02": "0x3D9dA720059ef002DE8E569d50524dB1B67D9194"
         }
       },
       {
         "name": "SupplyFuseSpark",
         "versions": {
-          "2024-09-29": "0xB48CF802C2D648c46ac7f752C81e29Fa2C955E9B"
+          "2024-09-29": "0xB48CF802C2D648c46ac7f752C81e29Fa2C955E9B",
+          "2026-12-02": "0xAb044315DC9636953ad5F28543b6233518D132a7"
         }
       },
       {
         "name": "SwapDeployFuseEulerV2",
         "versions": {
-          "2026-06-23": "0x6A1E8Cef962AEb714A3e6FEcdB89ae6183cc0165"
+          "2026-06-23": "0x6A1E8Cef962AEb714A3e6FEcdB89ae6183cc0165",
+          "2026-12-02": "0xc340572aC0269b5AaEC3EF41191Cd6BaD275A4D7"
         }
       },
       {
         "name": "SwapFuseUniswapV2",
         "versions": {
-          "2026-03-18": "0x37a720Cf7F7dA943E4244F97903a85c997cab359"
+          "2026-03-18": "0x37a720Cf7F7dA943E4244F97903a85c997cab359",
+          "2026-12-02": "0xB3379831BCe963D2Ced82E581129cFa1480180a9"
         }
       },
       {
         "name": "SwapFuseUniswapV3",
         "versions": {
-          "2026-03-18": "0xA1D8600f64aA82161ba9265ffeBFDe6a78F1275C"
+          "2026-03-18": "0xA1D8600f64aA82161ba9265ffeBFDe6a78F1275C",
+          "2026-12-02": "0x5A992C518B897F03cdAce287B6Ee0e1324aD4Cc4"
         }
       },
       {
         "name": "SwapFuseUniversalTokenSwapper",
         "versions": {
-          "2025-01-16": "0x08dFdBB6Ecf19f1fc974E0675783E1150B2B650F"
+          "2025-01-16": "0x08dFdBB6Ecf19f1fc974E0675783E1150B2B650F",
+          "2026-12-02": "0x5B7E4C3A3036159a3E40B34d7879FF167bE5bC83"
         }
       },
       {
         "name": "SwapFuseUniversalTokenSwapperEth",
         "versions": {
-          "2025-04-29": "0xee9a18F0De64E8Eb399A3BaEF0550aa50A218768"
+          "2025-04-29": "0xee9a18F0De64E8Eb399A3BaEF0550aa50A218768",
+          "2026-12-02": "0x439A3da02050bf589ce7F35aeda3F0Ed2Fa9B094"
         }
       },
       {
@@ -2326,13 +2463,15 @@
       {
         "name": "SwapFuseUniversalTokenSwapperWithVerification",
         "versions": {
-          "2025-07-25": "0x4E0B22A5052B640967c55b92401b1c067FdA53e0"
+          "2025-07-25": "0x4E0B22A5052B640967c55b92401b1c067FdA53e0",
+          "2026-12-02": "0x402649fB355f7e54fa0Da26e47Fad7CCFd3C18dC"
         }
       },
       {
         "name": "SwapFuseUniversalTokenSwapperWithVerificationV2",
         "versions": {
-          "2026-06-23": "0x65f24c9E91752BeC40397B232458DfdAC27e69a6"
+          "2026-06-23": "0x65f24c9E91752BeC40397B232458DfdAC27e69a6",
+          "2026-12-02": "0x9d147c2972195355Aa4D1c7ee6c169d46b3D31b4"
         }
       },
       {
@@ -2345,13 +2484,15 @@
       {
         "name": "SwapReconfigureFuseEulerV2",
         "versions": {
-          "2026-06-23": "0xd8c2DE8ddA805a8Bdc731A3f8c6EBAD99850005F"
+          "2026-06-23": "0xd8c2DE8ddA805a8Bdc731A3f8c6EBAD99850005F",
+          "2026-12-02": "0xF715123Af4De1adbe775640d7D89cea949ce53a2"
         }
       },
       {
         "name": "SwapRegistryFuseEulerV2",
         "versions": {
-          "2026-06-23": "0xcb7Ac645dA075a2b0391BA7102b8c383D4211fdC"
+          "2026-06-23": "0xcb7Ac645dA075a2b0391BA7102b8c383D4211fdC",
+          "2026-12-02": "0x2975192A034D3006C1F5a9Cb5F081F0531671B02"
         }
       },
       {
@@ -2375,7 +2516,8 @@
       {
         "name": "UniversalTokenSwapperEthFuseV2",
         "versions": {
-          "2026-06-23": "0xf3777089A4b31EF0f9e8B6f3762C6FBeD4dDA449"
+          "2026-06-23": "0xf3777089A4b31EF0f9e8B6f3762C6FBeD4dDA449",
+          "2026-12-02": "0x867a9CDA8c41a20F2E4803A1DbA30f8f2c8a50cF"
         }
       },
       {
@@ -2388,13 +2530,21 @@
       {
         "name": "UniversalTokenSwapperFuseV2",
         "versions": {
-          "2026-06-23": "0x5A62574a2b28cC73c63116919A9131fb4F51941b"
+          "2026-06-23": "0x5A62574a2b28cC73c63116919A9131fb4F51941b",
+          "2026-12-02": "0xe9D3B1d132958ea3f7C4864155e121866A605396"
+        }
+      },
+      {
+        "name": "UpdateWithdrawManagerMaintenanceFuse_max",
+        "versions": {
+          "2026-12-02": "0x9601B9066604CE2A7FA21862FFB168bF4F007978"
         }
       },
       {
         "name": "VeloraSwapperFuse",
         "versions": {
-          "2026-01-29": "0x8771e28451F0A2b891B3401c94bCfA272215D48b"
+          "2026-01-29": "0x8771e28451F0A2b891B3401c94bCfA272215D48b",
+          "2026-12-02": "0x3cfa92B7D547FFd180f72e5242b6d46A72dEdD14"
         }
       },
       {
@@ -2412,9 +2562,16 @@
     ],
     "prehooks": [
       {
+        "name": "CrosschainNavValidationPreHook",
+        "versions": {
+          "2026-12-02": "0xf814AbAD7664E61c328A50Ed02197A89127d0A57"
+        }
+      },
+      {
         "name": "ExchangeRateValidatorPreHook",
         "versions": {
-          "2025-11-18": "0xEF23ea0EC8cb31aa78E8D4F59771f24b84706199"
+          "2025-11-18": "0xEF23ea0EC8cb31aa78E8D4F59771f24b84706199",
+          "2026-12-02": "0x6f41139b39af3DF9eb2A1a1C1C91820F1e907cf3"
         }
       },
       {
