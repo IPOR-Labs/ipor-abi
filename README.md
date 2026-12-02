@@ -6,7 +6,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Fuses List
 
-*Last updated: 2026-12-02 03:11:55 UTC*
+*Last updated: 2026-12-02 04:50:46 UTC*
 
 ### Ethereum Fuses
 
@@ -1525,7 +1525,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## PreHooks List
 
-*Last updated: 2026-12-02 03:11:58 UTC*
+*Last updated: 2026-12-02 04:50:47 UTC*
 
 ### Ethereum PreHooks
 
@@ -1686,7 +1686,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Price Oracles List
 
-*Last updated: 2026-11-24 04:12:02 UTC*
+*Last updated: 2026-12-02 07:19:24 UTC*
 
 ### Ethereum Price Oracles
 

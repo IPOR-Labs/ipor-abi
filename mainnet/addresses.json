@@ -1241,6 +1241,12 @@
         "token": "3bdBTC",
         "asset": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
         "PlasmaVault": "0xE50d17816c4D8CDDA3A38339A5B6aF062D1745C0"
+      },
+      {
+        "name": "Tesseract wETH Vault Share",
+        "token": "teWETH",
+        "asset": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+        "PlasmaVault": "0xa99846eE10727D4DB5b3769f47d44FD1b8689685"
       }
     ],
     "fuses": [
@@ -4507,6 +4513,18 @@
         "token": "dev-META-BS-ERHT",
         "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
         "PlasmaVault": "0xB058cbdFfd473e2495425b1D2977Fc927dd53abC"
+      },
+      {
+        "name": "IPOR Role Registry Test USDC",
+        "token": "ipRRtUSDC",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0xede33188690A0d26D4247d172B1678FB31952d36"
+      },
+      {
+        "name": "IPOR Role Registry Test USDC B",
+        "token": "ipRRtUSDCb",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0xeDdfA502233427800B5e8Ec48ADb40D0731a6873"
       }
     ],
     "fuses": [
@@ -7275,6 +7293,60 @@
         "token": "YEEE",
         "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
         "PlasmaVault": "0xA5ED2B09be1f39Eda6B9D03162FD37Afd22Bf65D"
+      },
+      {
+        "name": "vault weth",
+        "token": "WETH",
+        "asset": "0x04C0599Ae5A44757c0af6F9eC3b93da8976c150A",
+        "PlasmaVault": "0x7905B7a9F7703E1eAaCD23715937c9A445c81f9C"
+      },
+      {
+        "name": "USDC Lending Optimizer",
+        "token": "TAULOSP",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x45a21Fe911B2aea2696c74Fdb437205DfA7C0dcb"
+      },
+      {
+        "name": "Nvidia Carry Trade",
+        "token": "TAUNVDASP",
+        "asset": "0xb20000000000000000000078ee7ce2fE4908108C",
+        "PlasmaVault": "0x85d132d10dd4D9a06F84C1A881613AD74248E752"
+      },
+      {
+        "name": "Apple Carry Trade",
+        "token": "TAUAAPLSP",
+        "asset": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+        "PlasmaVault": "0xbC5Fc6c2B5F85B5040354a24777a14647095695E"
+      },
+      {
+        "name": "Google Carry Trade",
+        "token": "TAUGOOGSP",
+        "asset": "0xb2000000000000000000002D0BA3164cc74f58B7",
+        "PlasmaVault": "0xBa2A9B1382d5Ffe91E53892F2F5aA92F1a746ab8"
+      },
+      {
+        "name": "Meta Carry Trade",
+        "token": "TAUMETASP",
+        "asset": "0xb2000000000000000000008bC8786B856E61707C",
+        "PlasmaVault": "0xF046fBE30AEFBaC06BDbbcC34e175E055F3B05ee"
+      },
+      {
+        "name": "Tokenized Stocks Yield",
+        "token": "TAUTSYV",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xB05aAB0b437a2776F84faE6EAD990420BE6FE98D"
+      },
+      {
+        "name": "Krekk",
+        "token": "ASJO",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x40e42E00E7DC89786314d35E6a148e55Deb51DB9"
+      },
+      {
+        "name": "e2e-fusion-probe",
+        "token": "ACV-E2EP",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x5504BD3a3aC332f19df86C3eDa21E0D5730d227a"
       }
     ],
     "fuses": [
