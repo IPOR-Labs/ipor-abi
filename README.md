@@ -6,7 +6,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Fuses List
 
-*Last updated: 2026-12-02 04:50:46 UTC*
+*Last updated: 2026-12-07 15:14:22 UTC*
 
 ### Ethereum Fuses
 
@@ -1221,6 +1221,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `HyperCoreCancelFuse` | `0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c` [View](https://hyperevmscan.io/address/0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c#code) |
 | `HyperCoreDepositFuse` | `0x56460Eb21aFD387B9A05b9dC73ca4Ad64af4842b` [View](https://hyperevmscan.io/address/0x56460Eb21aFD387B9A05b9dC73ca4Ad64af4842b#code) |
 | `HyperCoreMarginFuse` | `0x374fc547610098a48E17686F43579b61A3512D66` [View](https://hyperevmscan.io/address/0x374fc547610098a48E17686F43579b61A3512D66#code) |
+| `HyperCoreMultiMarketOrderFuse` | `0xB2d69AD52CF650E0873d94622EDCe950B5721bb6` [View](https://hyperevmscan.io/address/0xB2d69AD52CF650E0873d94622EDCe950B5721bb6#code) |
 | `HyperCoreOrderFuse` | `0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c` [View](https://hyperevmscan.io/address/0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c#code) |
 | `HyperCoreSendFuse` | `0x01F14e0BD481269b3EaadA57e698fD904d45079b` [View](https://hyperevmscan.io/address/0x01F14e0BD481269b3EaadA57e698fD904d45079b#code) |
 | `PlasmaVaultBalanceAssetsValidationFuse` | `0x467ef84A334398E2EE41B9838582dBf37dd09673` [View](https://hyperevmscan.io/address/0x467ef84A334398E2EE41B9838582dBf37dd09673#code) |
@@ -1229,6 +1230,9 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `RWARescueFuse` | `0x424A7dc1E631A9410AA6Dc35283503A5befCAA08` [View](https://hyperevmscan.io/address/0x424A7dc1E631A9410AA6Dc35283503A5befCAA08#code) |
 | `RWAUnpauseFuse` | `0x534cA9A62C364969398487aF71922E7f51d32443` [View](https://hyperevmscan.io/address/0x534cA9A62C364969398487aF71922E7f51d32443#code) |
 | `RequestFeeRefundFuse` | `0xF781acE9A5bf7883123aA4c11e57a9F68Ec3Df52` [View](https://hyperevmscan.io/address/0xF781acE9A5bf7883123aA4c11e57a9F68Ec3Df52#code) |
+| `ReserveVaultBalanceFuse` | `0xfFd569941c841b01509BBD8CC9a19906844c243c` [View](https://hyperevmscan.io/address/0xfFd569941c841b01509BBD8CC9a19906844c243c#code) |
+| `ReserveVaultBoostBalanceFuse` | `0xd910e41E5ec29fd1f39F54D219c1D6f18Fcde583` [View](https://hyperevmscan.io/address/0xd910e41E5ec29fd1f39F54D219c1D6f18Fcde583#code) |
+| `ReserveVaultSupplyFuse` | `0x0ab990E01E82eba34120980199621BDB8b22c7D4` [View](https://hyperevmscan.io/address/0x0ab990E01E82eba34120980199621BDB8b22c7D4#code) |
 | `StargateCrosschainCommandFuse` | `0xa14ce8Ba6551676096a6fF1132b788F6e3e9CEF5` [View](https://hyperevmscan.io/address/0xa14ce8Ba6551676096a6fF1132b788F6e3e9CEF5#code) |
 | `StargateCrosschainSupplyFuse` | `0x7aB316888D524D84875Bf0773b2f7dd8E95a5755` [View](https://hyperevmscan.io/address/0x7aB316888D524D84875Bf0773b2f7dd8E95a5755#code) |
 | `SupplyFuseErc4626Market1` | `0xa3Ce85cC85DDb893A595406D7527E19d8310bE1d` [View](https://hyperevmscan.io/address/0xa3Ce85cC85DDb893A595406D7527E19d8310bE1d#code) |
@@ -1525,7 +1529,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## PreHooks List
 
-*Last updated: 2026-12-02 04:50:47 UTC*
+*Last updated: 2026-12-07 15:14:24 UTC*
 
 ### Ethereum PreHooks
 

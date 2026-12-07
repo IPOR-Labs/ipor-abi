@@ -10959,6 +10959,12 @@
         }
       },
       {
+        "name": "HyperCoreMultiMarketOrderFuse",
+        "versions": {
+          "2026-12-07": "0xB2d69AD52CF650E0873d94622EDCe950B5721bb6"
+        }
+      },
+      {
         "name": "HyperCoreOrderFuse",
         "versions": {
           "2026-10-22": "0x96f97c088E9610A036a2738B004DF04Ee9Cf17a2",
@@ -11006,6 +11012,24 @@
         "name": "RequestFeeRefundFuse",
         "versions": {
           "2026-07-09": "0xF781acE9A5bf7883123aA4c11e57a9F68Ec3Df52"
+        }
+      },
+      {
+        "name": "ReserveVaultBalanceFuse",
+        "versions": {
+          "2026-12-07": "0xfFd569941c841b01509BBD8CC9a19906844c243c"
+        }
+      },
+      {
+        "name": "ReserveVaultBoostBalanceFuse",
+        "versions": {
+          "2026-12-07": "0xd910e41E5ec29fd1f39F54D219c1D6f18Fcde583"
+        }
+      },
+      {
+        "name": "ReserveVaultSupplyFuse",
+        "versions": {
+          "2026-12-07": "0x0ab990E01E82eba34120980199621BDB8b22c7D4"
         }
       },
       {
