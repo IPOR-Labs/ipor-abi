@@ -6,7 +6,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Fuses List
 
-*Last updated: 2026-12-07 15:14:22 UTC*
+*Last updated: 2026-12-16 02:27:55 UTC*
 
 ### Ethereum Fuses
 
@@ -1216,14 +1216,23 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `FuseRedeemFromRequestPlasmaVaultMarket1` | `0x1E22C137997DaBd4452792516AcDFb402432eAa9` [View](https://hyperevmscan.io/address/0x1E22C137997DaBd4452792516AcDFb402432eAa9#code) |
 | `FuseRequestSharesPlasmaVaultMarket1` | `0x0A6aFE06dA41F9D86767C296E5398C65CA3889A4` [View](https://hyperevmscan.io/address/0x0A6aFE06dA41F9D86767C296E5398C65CA3889A4#code) |
 | `FuseRequestSharesPlasmaVaultV2` | `0xEA5CE8B0a7734E37285aB087b1a3c4Fef89C15b2` [View](https://hyperevmscan.io/address/0xEA5CE8B0a7734E37285aB087b1a3c4Fef89C15b2#code) |
+| `HyperCoreAccountModeFuse` | `0x7CcafF992cD7d6d77C2f2A9888A9c85e98379bba` [View](https://hyperevmscan.io/address/0x7CcafF992cD7d6d77C2f2A9888A9c85e98379bba#code) |
 | `HyperCoreBalanceFuse` | `0xac4e98210027313E25f1a4655096FFAd0d47b7F7` [View](https://hyperevmscan.io/address/0xac4e98210027313E25f1a4655096FFAd0d47b7F7#code) |
 | `HyperCoreBuilderFeeFuse` | `0xa4476CF46C9CE9bC53704d1df11306a8269aF41b` [View](https://hyperevmscan.io/address/0xa4476CF46C9CE9bC53704d1df11306a8269aF41b#code) |
-| `HyperCoreCancelFuse` | `0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c` [View](https://hyperevmscan.io/address/0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c#code) |
+| `HyperCoreCancelFuse` | `0x8c05d0398A775B1Dcb4299E58E7764FEfABa10e2` [View](https://hyperevmscan.io/address/0x8c05d0398A775B1Dcb4299E58E7764FEfABa10e2#code) |
 | `HyperCoreDepositFuse` | `0x56460Eb21aFD387B9A05b9dC73ca4Ad64af4842b` [View](https://hyperevmscan.io/address/0x56460Eb21aFD387B9A05b9dC73ca4Ad64af4842b#code) |
+| `HyperCoreHypeBridgeCreateFuse` | `0xB928e824956AfAbc0710766d4c8b572A012E2E09` [View](https://hyperevmscan.io/address/0xB928e824956AfAbc0710766d4c8b572A012E2E09#code) |
+| `HyperCoreHypeBridgeFuse` | `0x97cd35883efB89cf7901749B6698135fDbc98807` [View](https://hyperevmscan.io/address/0x97cd35883efB89cf7901749B6698135fDbc98807#code) |
 | `HyperCoreMarginFuse` | `0x374fc547610098a48E17686F43579b61A3512D66` [View](https://hyperevmscan.io/address/0x374fc547610098a48E17686F43579b61A3512D66#code) |
-| `HyperCoreMultiMarketOrderFuse` | `0xB2d69AD52CF650E0873d94622EDCe950B5721bb6` [View](https://hyperevmscan.io/address/0xB2d69AD52CF650E0873d94622EDCe950B5721bb6#code) |
-| `HyperCoreOrderFuse` | `0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c` [View](https://hyperevmscan.io/address/0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c#code) |
+| `HyperCoreMultiMarketOrderFuse` | `0xa4222e33f8CC113bc4A0c7d94B7916CF7a03a666` [View](https://hyperevmscan.io/address/0xa4222e33f8CC113bc4A0c7d94B7916CF7a03a666#code) |
+| `HyperCoreOrderFuse` | `0xdE11e4Fc7FeEe44DE9938A1EB90b9ba53D23dAa9` [View](https://hyperevmscan.io/address/0xdE11e4Fc7FeEe44DE9938A1EB90b9ba53D23dAa9#code) |
 | `HyperCoreSendFuse` | `0x01F14e0BD481269b3EaadA57e698fD904d45079b` [View](https://hyperevmscan.io/address/0x01F14e0BD481269b3EaadA57e698fD904d45079b#code) |
+| `HyperCoreSpotOrderFuse` | `0xBc8295fc82b315dC9c9B0De376b176414c01Cd27` [View](https://hyperevmscan.io/address/0xBc8295fc82b315dC9c9B0De376b176414c01Cd27#code) |
+| `HyperlendBalanceFuse` | `0x46C2648d403170a81640902AA671Fd9F36C295ae` [View](https://hyperevmscan.io/address/0x46C2648d403170a81640902AA671Fd9F36C295ae#code) |
+| `HyperlendBorrowFuse` | `0xC15F06DcDeD50158B8f200fF0009512092Ef70dd` [View](https://hyperevmscan.io/address/0xC15F06DcDeD50158B8f200fF0009512092Ef70dd#code) |
+| `HyperlendCollateralFuse` | `0xF939826986a8c3BC36C7ecf13b3307aB53Ea58a1` [View](https://hyperevmscan.io/address/0xF939826986a8c3BC36C7ecf13b3307aB53Ea58a1#code) |
+| `HyperlendRepayWithATokensFuse` | `0xedbCdbb427142A36a60F16f1418eFA676d033c70` [View](https://hyperevmscan.io/address/0xedbCdbb427142A36a60F16f1418eFA676d033c70#code) |
+| `HyperlendSupplyFuse` | `0xAA54fB0212C5768d5AC19e9D7dAa36dE52b37F0E` [View](https://hyperevmscan.io/address/0xAA54fB0212C5768d5AC19e9D7dAa36dE52b37F0E#code) |
 | `PlasmaVaultBalanceAssetsValidationFuse` | `0x467ef84A334398E2EE41B9838582dBf37dd09673` [View](https://hyperevmscan.io/address/0x467ef84A334398E2EE41B9838582dBf37dd09673#code) |
 | `RWABalanceFuse` | `0xbEBc308b954311d8Cb2F95DD8a583Ed7bbB3A9d4` [View](https://hyperevmscan.io/address/0xbEBc308b954311d8Cb2F95DD8a583Ed7bbB3A9d4#code) |
 | `RWAOperationFuse` | `0xfaA377b5099267d8e36E2B1Ea288F82681D9bea4` [View](https://hyperevmscan.io/address/0xfaA377b5099267d8e36E2B1Ea288F82681D9bea4#code) |
@@ -1266,9 +1275,12 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `CrosschainClaimFuse` | `0x77bE16F7b33332BE2589E8E0582b397c524cF0d9` [View](https://hyperevmscan.io/address/0x77bE16F7b33332BE2589E8E0582b397c524cF0d9#code) |
 | `HyperCoreBalanceFuse` | `0xbEd25202529DCD2a05f7D8944B10779b6dbc6Fa6` [View](https://hyperevmscan.io/address/0xbEd25202529DCD2a05f7D8944B10779b6dbc6Fa6#code) |
 | `HyperCoreBuilderFeeFuse` | `0xf6dF3B5D427E9B46C5D14684512E467C9B71AD6c` [View](https://hyperevmscan.io/address/0xf6dF3B5D427E9B46C5D14684512E467C9B71AD6c#code) |
+| `HyperCoreCancelFuse` | `0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c` [View](https://hyperevmscan.io/address/0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c#code) |
 | `HyperCoreCancelFuse` | `0xdbf6833211A41B2edD5575e639E2Bb5C6dea6fD8` [View](https://hyperevmscan.io/address/0xdbf6833211A41B2edD5575e639E2Bb5C6dea6fD8#code) |
 | `HyperCoreDepositFuse` | `0x5DBB60251Ff1F4BD57394976F4526987d05d1eB6` [View](https://hyperevmscan.io/address/0x5DBB60251Ff1F4BD57394976F4526987d05d1eB6#code) |
 | `HyperCoreMarginFuse` | `0xE7e8a7D15e4eb558B953d91c602EFfDbE913959e` [View](https://hyperevmscan.io/address/0xE7e8a7D15e4eb558B953d91c602EFfDbE913959e#code) |
+| `HyperCoreMultiMarketOrderFuse` | `0xB2d69AD52CF650E0873d94622EDCe950B5721bb6` [View](https://hyperevmscan.io/address/0xB2d69AD52CF650E0873d94622EDCe950B5721bb6#code) |
+| `HyperCoreOrderFuse` | `0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c` [View](https://hyperevmscan.io/address/0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c#code) |
 | `HyperCoreOrderFuse` | `0x96f97c088E9610A036a2738B004DF04Ee9Cf17a2` [View](https://hyperevmscan.io/address/0x96f97c088E9610A036a2738B004DF04Ee9Cf17a2#code) |
 | `HyperCoreSendFuse` | `0x0C7b6788716eD1563De79743C2b7690D82f7C999` [View](https://hyperevmscan.io/address/0x0C7b6788716eD1563De79743C2b7690D82f7C999#code) |
 | `StargateCrosschainCommandFuse` | `0x1db232F02E2E02Be39c69eac1e464643505f57ea` [View](https://hyperevmscan.io/address/0x1db232F02E2E02Be39c69eac1e464643505f57ea#code) |
@@ -1529,7 +1541,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## PreHooks List
 
-*Last updated: 2026-12-07 15:14:24 UTC*
+*Last updated: 2026-12-16 02:27:56 UTC*
 
 ### Ethereum PreHooks
 
@@ -1641,8 +1653,13 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `CrosschainNavValidationPreHook` | `0xf814AbAD7664E61c328A50Ed02197A89127d0A57` [View](https://hyperevmscan.io/address/0xf814AbAD7664E61c328A50Ed02197A89127d0A57#code) |
 | `ExchangeRateValidatorPreHook` | `0xD95d0Da878A3E5F1dFDbe0622A2FF0816286b986` [View](https://hyperevmscan.io/address/0xD95d0Da878A3E5F1dFDbe0622A2FF0816286b986#code) |
 | `ExternalStatePausePreHook` | `0xE948331A9A2d26E4092cA30849f983d3Af3abc06` [View](https://hyperevmscan.io/address/0xE948331A9A2d26E4092cA30849f983d3Af3abc06#code) |
-| `HyperCoreCapitalFlowPreHook` | `0x3ef32a6005AadF9A696347e99c0Fc3C4Dafe344C` [View](https://hyperevmscan.io/address/0x3ef32a6005AadF9A696347e99c0Fc3C4Dafe344C#code) |
+| `HyperCoreCapitalFlowFullRefreshGatedPreHookHype` | `0xDA4Af7b50C8db7c865Cc00929F9A19c4954A4D9A` [View](https://hyperevmscan.io/address/0xDA4Af7b50C8db7c865Cc00929F9A19c4954A4D9A#code) |
+| `HyperCoreCapitalFlowFullRefreshPreHook` | `0xE75143A4c633e07cD1D100BD52bc7B54f40eaCf8` [View](https://hyperevmscan.io/address/0xE75143A4c633e07cD1D100BD52bc7B54f40eaCf8#code) |
+| `HyperCoreCapitalFlowPreHook` | `0x7558300bb43307484064aAc65576DbEf93aA80Ae` [View](https://hyperevmscan.io/address/0x7558300bb43307484064aAc65576DbEf93aA80Ae#code) |
+| `HyperCoreCapitalFlowPreHookFactoryImpl` | `0x9FAE2378a44fb039B6b861F0b0330d61b03Ad108` [View](https://hyperevmscan.io/address/0x9FAE2378a44fb039B6b861F0b0330d61b03Ad108#code) |
+| `HyperCoreCapitalFlowPreHookFactoryProxy` | `0x3D02Caf28749d1D8f1661B70bDdE773f51ae84C7` [View](https://hyperevmscan.io/address/0x3D02Caf28749d1D8f1661B70bDdE773f51ae84C7#code) |
 | `HyperCorePendingActionPreHook` | `0xB4c7B646Ad0FF89D7fAF9Efc36550b062e72883e` [View](https://hyperevmscan.io/address/0xB4c7B646Ad0FF89D7fAF9Efc36550b062e72883e#code) |
+| `HyperCorePendingSafeActionPreHook` | `0x36B2d59eeC99156C8d3E401dc6d49707e37C265e` [View](https://hyperevmscan.io/address/0x36B2d59eeC99156C8d3E401dc6d49707e37C265e#code) |
 | `PreHookPauseFunction` | `0x9f340D4165231A62081616F5F5Ee25d49eF42C07` [View](https://hyperevmscan.io/address/0x9f340D4165231A62081616F5F5Ee25d49eF42C07#code) |
 | `PreHookUpdateBalancesIgnoreDust` | `0x404513a7D7382bEEF1101d62d6d2484eDe64e6f4` [View](https://hyperevmscan.io/address/0x404513a7D7382bEEF1101d62d6d2484eDe64e6f4#code) |
 | `RWAPausePreHook` | `0x2bd3E192e76cd784252d3505181a79a3aeaa4Ce4` [View](https://hyperevmscan.io/address/0x2bd3E192e76cd784252d3505181a79a3aeaa4Ce4#code) |
@@ -1652,6 +1669,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | PreHook Name | Address / View in Explorer |
 |-----------|---------------------------|
 | `CrosschainNavValidationPreHook` | `0xA17c7A5Ed994aA5FE99C22B37DeCBCbfb32FaFe3` [View](https://hyperevmscan.io/address/0xA17c7A5Ed994aA5FE99C22B37DeCBCbfb32FaFe3#code) |
+| `HyperCoreCapitalFlowPreHook` | `0x3ef32a6005AadF9A696347e99c0Fc3C4Dafe344C` [View](https://hyperevmscan.io/address/0x3ef32a6005AadF9A696347e99c0Fc3C4Dafe344C#code) |
 | `HyperCoreCapitalFlowPreHook` | `0xbA999E8b50bDC2672CcE13A1F896aaD7Dc5BE547` [View](https://hyperevmscan.io/address/0xbA999E8b50bDC2672CcE13A1F896aaD7Dc5BE547#code) |
 | `HyperCorePendingActionPreHook` | `0xd240690cf7C41dDD75863c4b4a9358ea62B20c85` [View](https://hyperevmscan.io/address/0xd240690cf7C41dDD75863c4b4a9358ea62B20c85#code) |
 

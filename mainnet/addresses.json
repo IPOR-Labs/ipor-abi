@@ -10924,6 +10924,12 @@
         }
       },
       {
+        "name": "HyperCoreAccountModeFuse",
+        "versions": {
+          "2026-12-16": "0x7CcafF992cD7d6d77C2f2A9888A9c85e98379bba"
+        }
+      },
+      {
         "name": "HyperCoreBalanceFuse",
         "versions": {
           "2026-10-22": "0xbEd25202529DCD2a05f7D8944B10779b6dbc6Fa6",
@@ -10941,7 +10947,8 @@
         "name": "HyperCoreCancelFuse",
         "versions": {
           "2026-10-22": "0xdbf6833211A41B2edD5575e639E2Bb5C6dea6fD8",
-          "2026-11-20": "0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c"
+          "2026-11-20": "0x78c8Ba7B1899e86A7D865aF9d932C1F52DAB7F5c",
+          "2026-12-16": "0x8c05d0398A775B1Dcb4299E58E7764FEfABa10e2"
         }
       },
       {
@@ -10949,6 +10956,18 @@
         "versions": {
           "2026-10-22": "0x5DBB60251Ff1F4BD57394976F4526987d05d1eB6",
           "2026-11-20": "0x56460Eb21aFD387B9A05b9dC73ca4Ad64af4842b"
+        }
+      },
+      {
+        "name": "HyperCoreHypeBridgeCreateFuse",
+        "versions": {
+          "2026-12-16": "0xB928e824956AfAbc0710766d4c8b572A012E2E09"
+        }
+      },
+      {
+        "name": "HyperCoreHypeBridgeFuse",
+        "versions": {
+          "2026-12-16": "0x97cd35883efB89cf7901749B6698135fDbc98807"
         }
       },
       {
@@ -10961,14 +10980,16 @@
       {
         "name": "HyperCoreMultiMarketOrderFuse",
         "versions": {
-          "2026-12-07": "0xB2d69AD52CF650E0873d94622EDCe950B5721bb6"
+          "2026-12-07": "0xB2d69AD52CF650E0873d94622EDCe950B5721bb6",
+          "2026-12-16": "0xa4222e33f8CC113bc4A0c7d94B7916CF7a03a666"
         }
       },
       {
         "name": "HyperCoreOrderFuse",
         "versions": {
           "2026-10-22": "0x96f97c088E9610A036a2738B004DF04Ee9Cf17a2",
-          "2026-11-20": "0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c"
+          "2026-11-20": "0xC51a74b7c7299D90993B5162B0a64f5E3CEb132c",
+          "2026-12-16": "0xdE11e4Fc7FeEe44DE9938A1EB90b9ba53D23dAa9"
         }
       },
       {
@@ -10976,6 +10997,42 @@
         "versions": {
           "2026-10-22": "0x0C7b6788716eD1563De79743C2b7690D82f7C999",
           "2026-11-20": "0x01F14e0BD481269b3EaadA57e698fD904d45079b"
+        }
+      },
+      {
+        "name": "HyperCoreSpotOrderFuse",
+        "versions": {
+          "2026-12-16": "0xBc8295fc82b315dC9c9B0De376b176414c01Cd27"
+        }
+      },
+      {
+        "name": "HyperlendBalanceFuse",
+        "versions": {
+          "2026-12-16": "0x46C2648d403170a81640902AA671Fd9F36C295ae"
+        }
+      },
+      {
+        "name": "HyperlendBorrowFuse",
+        "versions": {
+          "2026-12-16": "0xC15F06DcDeD50158B8f200fF0009512092Ef70dd"
+        }
+      },
+      {
+        "name": "HyperlendCollateralFuse",
+        "versions": {
+          "2026-12-16": "0xF939826986a8c3BC36C7ecf13b3307aB53Ea58a1"
+        }
+      },
+      {
+        "name": "HyperlendRepayWithATokensFuse",
+        "versions": {
+          "2026-12-16": "0xedbCdbb427142A36a60F16f1418eFA676d033c70"
+        }
+      },
+      {
+        "name": "HyperlendSupplyFuse",
+        "versions": {
+          "2026-12-16": "0xAA54fB0212C5768d5AC19e9D7dAa36dE52b37F0E"
         }
       },
       {
@@ -11151,10 +11208,35 @@
         }
       },
       {
+        "name": "HyperCoreCapitalFlowFullRefreshGatedPreHookHype",
+        "versions": {
+          "2026-12-16": "0xDA4Af7b50C8db7c865Cc00929F9A19c4954A4D9A"
+        }
+      },
+      {
+        "name": "HyperCoreCapitalFlowFullRefreshPreHook",
+        "versions": {
+          "2026-12-16": "0xE75143A4c633e07cD1D100BD52bc7B54f40eaCf8"
+        }
+      },
+      {
         "name": "HyperCoreCapitalFlowPreHook",
         "versions": {
           "2026-10-22": "0xbA999E8b50bDC2672CcE13A1F896aaD7Dc5BE547",
-          "2026-11-20": "0x3ef32a6005AadF9A696347e99c0Fc3C4Dafe344C"
+          "2026-11-20": "0x3ef32a6005AadF9A696347e99c0Fc3C4Dafe344C",
+          "2026-12-16": "0x7558300bb43307484064aAc65576DbEf93aA80Ae"
+        }
+      },
+      {
+        "name": "HyperCoreCapitalFlowPreHookFactoryImpl",
+        "versions": {
+          "2026-12-16": "0x9FAE2378a44fb039B6b861F0b0330d61b03Ad108"
+        }
+      },
+      {
+        "name": "HyperCoreCapitalFlowPreHookFactoryProxy",
+        "versions": {
+          "2026-12-16": "0x3D02Caf28749d1D8f1661B70bDdE773f51ae84C7"
         }
       },
       {
@@ -11162,6 +11244,12 @@
         "versions": {
           "2026-10-22": "0xd240690cf7C41dDD75863c4b4a9358ea62B20c85",
           "2026-11-20": "0xB4c7B646Ad0FF89D7fAF9Efc36550b062e72883e"
+        }
+      },
+      {
+        "name": "HyperCorePendingSafeActionPreHook",
+        "versions": {
+          "2026-12-16": "0x36B2d59eeC99156C8d3E401dc6d49707e37C265e"
         }
       },
       {
