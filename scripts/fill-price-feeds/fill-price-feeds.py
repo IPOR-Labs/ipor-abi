@@ -231,12 +231,10 @@ def update_addresses_json(priceoracles_file, addresses_file):
                 "arbitrum": {"price_oracles": []},
                 "base": {"price_oracles": []},
                 "unichain": {"price_oracles": []},
-                "tac": {"price_oracles": []},
                 "ink": {"price_oracles": []},
                 "plasma": {"price_oracles": []},
                 "avalanche": {"price_oracles": []},
                 "katana": {"price_oracles": []},
-                "botanix": {"price_oracles": []},
                 "hyperevm": {"price_oracles": []},
                 "robinhood": {"price_oracles": []},
                 "monad": {"price_oracles": []},
@@ -249,12 +247,10 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "arbitrum": {},
             "base": {},
             "unichain": {},
-            "tac": {},
             "ink": {},
             "plasma": {},
             "avalanche": {},
             "katana": {},
-            "botanix": {},
             "hyperevm": {},
             "robinhood": {},
             "monad": {},
@@ -282,12 +278,10 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "arbitrum": {},
             "base": {},
             "unichain": {},
-            "tac": {},
             "ink": {},
             "plasma": {},
             "avalanche": {},
             "katana": {},
-            "botanix": {},
             "hyperevm": {},
             "robinhood": {},
             "monad": {},
@@ -300,12 +294,10 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "arbitrum": {},
             "base": {},
             "unichain": {},
-            "tac": {},
             "ink": {},
             "plasma": {},
             "avalanche": {},
             "katana": {},
-            "botanix": {},
             "hyperevm": {},
             "robinhood": {},
             "monad": {},
@@ -318,12 +310,10 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "arbitrum": {},
             "base": {},
             "unichain": {},
-            "tac": {},
             "ink": {},
             "plasma": {},
             "avalanche": {},
             "katana": {},
-            "botanix": {},
             "hyperevm": {},
             "robinhood": {},
             "monad": {},
@@ -341,8 +331,6 @@ def update_addresses_json(priceoracles_file, addresses_file):
                 chain = "base"
             elif "unichain" in file_path:
                 chain = "unichain"
-            elif "tac" in file_path:
-                chain = "tac"
             elif "ink" in file_path:
                 chain = "ink"
             elif "plasma" in file_path:
@@ -351,8 +339,6 @@ def update_addresses_json(priceoracles_file, addresses_file):
                 chain = "avalanche"
             elif "katana" in file_path:
                 chain = "katana"
-            elif "botanix" in file_path:
-                chain = "botanix"
             elif "hyperevm" in file_path:
                 chain = "hyperevm"
             elif "robinhood" in file_path:

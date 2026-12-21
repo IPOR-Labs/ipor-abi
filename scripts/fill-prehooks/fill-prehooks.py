@@ -49,12 +49,10 @@ def update_addresses_json(prehooks_file, addresses_file):
                 "arbitrum": {"prehooks": []},
                 "base": {"prehooks": []},
                 "unichain": {"prehooks": []},
-                "tac": {"prehooks": []},
                 "ink": {"prehooks": []},
                 "plasma": {"prehooks": []},
                 "avalanche": {"prehooks": []},
                 "katana": {"prehooks": []},
-                "botanix": {"prehooks": []},
                 "hyperevm": {"prehooks": []},
                 "robinhood": {"prehooks": []},
                 "monad": {"prehooks": []},
@@ -67,12 +65,10 @@ def update_addresses_json(prehooks_file, addresses_file):
             "arbitrum": {},
             "base": {},
             "unichain": {},
-            "tac": {},
             "ink": {},
             "plasma": {},
             "avalanche": {},
             "katana": {},
-            "botanix": {},
             "hyperevm": {},
             "robinhood": {},
             "monad": {},
@@ -100,8 +96,6 @@ def update_addresses_json(prehooks_file, addresses_file):
                 chain = "base"
             elif "unichain" in file_path:
                 chain = "unichain"
-            elif "tac" in file_path:
-                chain = "tac"
             elif "ink" in file_path:
                 chain = "ink"
             elif "plasma" in file_path:
@@ -110,8 +104,6 @@ def update_addresses_json(prehooks_file, addresses_file):
                 chain = "avalanche"
             elif "katana" in file_path:
                 chain = "katana"
-            elif "botanix" in file_path:
-                chain = "botanix"
             elif "hyperevm" in file_path:
                 chain = "hyperevm"
             elif "robinhood" in file_path:

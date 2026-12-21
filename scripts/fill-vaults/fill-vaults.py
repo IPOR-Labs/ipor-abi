@@ -110,12 +110,10 @@ def update_addresses_json(plasma_vaults_file, addresses_file):
                 "arbitrum": {"vaults": []},
                 "base": {"vaults": []},
                 "unichain": {"vaults": []},
-                "tac": {"vaults": []},
                 "ink": {"vaults": []},
                 "plasma": {"vaults": []},
                 "avalanche": {"vaults": []},
                 "katana": {"vaults": []},
-                "botanix": {"vaults": []},
                 "hyperevm": {"vaults": []},
                 "robinhood": {"vaults": []},
                 "monad": {"vaults": []},
@@ -135,8 +133,6 @@ def update_addresses_json(plasma_vaults_file, addresses_file):
                 chain = "base"
             elif "unichain" in file_path:
                 chain = "unichain"
-            elif "tac" in file_path:
-                chain = "tac"
             elif "ink" in file_path:
                 chain = "ink"
             elif "plasma" in file_path:
@@ -145,8 +141,6 @@ def update_addresses_json(plasma_vaults_file, addresses_file):
                 chain = "avalanche"
             elif "katana" in file_path:
                 chain = "katana"
-            elif "botanix" in file_path:
-                chain = "botanix"
             elif "hyperevm" in file_path:
                 chain = "hyperevm"
             elif "robinhood" in file_path:
