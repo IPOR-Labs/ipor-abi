@@ -6,7 +6,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Fuses List
 
-*Last updated: 2026-12-22 17:20:47 UTC*
+*Last updated: 2026-12-22 17:23:26 UTC*
 
 ### Ethereum Fuses
 
@@ -1561,7 +1561,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## PreHooks List
 
-*Last updated: 2026-12-22 17:20:48 UTC*
+*Last updated: 2026-12-22 17:23:27 UTC*
 
 ### Ethereum PreHooks
 
@@ -1722,7 +1722,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Price Oracles List
 
-*Last updated: 2026-12-02 07:19:24 UTC*
+*Last updated: 2026-12-22 18:31:38 UTC*
 
 ### Ethereum Price Oracles
 
@@ -2076,3 +2076,22 @@ No price feeds found for this version.
 ##### Version 2026-10-29 - `0xbcD1cA123217A06a87f412a28AA28D13CC6C3f98` [View](https://polygonscan.com/address/0xbcD1cA123217A06a87f412a28AA28D13CC6C3f98#code)
 
 No price feeds found for this version.
+
+
+### BNB Price Oracles
+
+| Price Oracle Name | Address / View in Explorer |
+|-----------|---------------------------|
+| `PriceOracleMiddlewareUsdWithRolesProxy` | `0xEB301510a883b98e9C1Ca3E526f0cD68BE1490AD` [View](https://bscscan.com/address/0xEB301510a883b98e9C1Ca3E526f0cD68BE1490AD#code) |
+
+#### Price Feeds for `PriceOracleMiddlewareUsdWithRolesProxy`
+
+##### Version 2026-12-22 - `0xEB301510a883b98e9C1Ca3E526f0cD68BE1490AD` [View](https://bscscan.com/address/0xEB301510a883b98e9C1Ca3E526f0cD68BE1490AD#code)
+
+| Asset | Source / View in Explorer |
+|-------|---------------|
+| **USDT** `0x55d398326f99059fF775485246999027B3197955` | `0xB97Ad0E74fa7d920791E90258A6E2085088b4320` [View](https://bscscan.com/address/0xB97Ad0E74fa7d920791E90258A6E2085088b4320) |
+| **USDC** `0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d` | `0x51597f405303C4377E36123cBc172b13269EA163` [View](https://bscscan.com/address/0x51597f405303C4377E36123cBc172b13269EA163) |
+| **WBNB** `0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c` | `0x0567F2323251f0Aab15c8dFb1967E4e8A7D42aeE` [View](https://bscscan.com/address/0x0567F2323251f0Aab15c8dFb1967E4e8A7D42aeE) |
+| **BTCB** `0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c` | `0x264990fbd0A4796A3E3d8E37C4d5F87a3aCa5Ebf` [View](https://bscscan.com/address/0x264990fbd0A4796A3E3d8E37C4d5F87a3aCa5Ebf) |
+| **ETH** `0x2170Ed0880ac9A755fd29B2688956BD959F933F8` | `0x9ef1B8c0E4F7dc8bF5719Ea496883DC6401d5b2e` [View](https://bscscan.com/address/0x9ef1B8c0E4F7dc8bF5719Ea496883DC6401d5b2e) |
