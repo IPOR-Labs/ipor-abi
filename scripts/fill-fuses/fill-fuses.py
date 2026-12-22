@@ -77,7 +77,8 @@ def update_addresses_json(fuses_file, addresses_file):
                 "robinhood": {"fuses": []},
                 "monad": {"fuses": []},
                 "flare": {"fuses": []},
-                "polygon": {"fuses": []}
+                "polygon": {"fuses": []},
+                "bnb": {"fuses": []}
             }
 
         blockchain_fuses = {
@@ -93,7 +94,8 @@ def update_addresses_json(fuses_file, addresses_file):
             "robinhood": {},
             "monad": {},
             "flare": {},
-            "polygon": {}
+            "polygon": {},
+            "bnb": {}
         }
 
         web3_connections = create_web3_connections()
@@ -134,6 +136,8 @@ def update_addresses_json(fuses_file, addresses_file):
                 chain = "flare"
             elif "polygon" in file_path:
                 chain = "polygon"
+            elif "bnb" in file_path:
+                chain = "bnb"
 
             if not chain:
                 continue
