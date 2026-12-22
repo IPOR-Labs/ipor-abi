@@ -1247,6 +1247,48 @@
         "token": "teWETH",
         "asset": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
         "PlasmaVault": "0xa99846eE10727D4DB5b3769f47d44FD1b8689685"
+      },
+      {
+        "name": "CurveYield Gold",
+        "token": "cyPAXG",
+        "asset": "0x45804880De22913dAFE09f4980848ECE6EcbAf78",
+        "PlasmaVault": "0x6Db4fFa715d13Ad2c3B8381dB0e2e30CA7Bf0Fc6"
+      },
+      {
+        "name": "TESS syrupUSDG USDG (USDC) Loop",
+        "token": "tesssyrupUSDG",
+        "asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "PlasmaVault": "0xaFB798990eC0137cA4B79C0D1f3C4F7E09658a43"
+      },
+      {
+        "name": "TESS WBTC PRIME Loop",
+        "token": "tessWBTCprime",
+        "asset": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+        "PlasmaVault": "0x78A8a5Bb845f74003ffABBf5C8475d862Fc8D925"
+      },
+      {
+        "name": "Bellaman wBTC Core",
+        "token": "bmWBTC",
+        "asset": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+        "PlasmaVault": "0xf560b072D304476B204A4B6E4c7f520C23276764"
+      },
+      {
+        "name": "AlphaZero crvUSD Peg USDC",
+        "token": "azCRVPEGu",
+        "asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "PlasmaVault": "0x62038A49f340E97593599F9E03e9d72cf777044E"
+      },
+      {
+        "name": "TESS USDC SyrupUSDG (Arbitrum) Loop",
+        "token": "tesssyrupUSDGARBloop",
+        "asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "PlasmaVault": "0xf2ba137390896199Ddc7Da2f4ebA607494CFEf81"
+      },
+      {
+        "name": "TESS USDC HL HYPE Vault",
+        "token": "tessHLhype",
+        "asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "PlasmaVault": "0x8716Ff08E21d6DbB82B0e3A8Fc7D7e5d8206B4B9"
       }
     ],
     "fuses": [
@@ -4525,6 +4567,36 @@
         "token": "ipRRtUSDCb",
         "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
         "PlasmaVault": "0xeDdfA502233427800B5e8Ec48ADb40D0731a6873"
+      },
+      {
+        "name": "Bitget USDC Lending Vault",
+        "token": "KR-USDC-LEND",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0xE7199578721A9A7211Ae32DDE21Bfb780fc2FF2e"
+      },
+      {
+        "name": "Aave Test",
+        "token": "AAVEUSDC",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0xBEbd773d2A83bF07dcA87aA130158BA47ABF64Ff"
+      },
+      {
+        "name": "QA Crosschain 04",
+        "token": "QACC04",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0x24880e2d223D24CEE6f8B1d1D8DeD458Bf3c317b"
+      },
+      {
+        "name": "IPOR25906",
+        "token": "IP25906",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0xFA216c340f67F708cD01aE3F24a9bDB278Df97c2"
+      },
+      {
+        "name": "IPOR Arb Owned Vault",
+        "token": "IPXA",
+        "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "PlasmaVault": "0x3C2045cB3A826320ece3fbf1F458F7126fb0774E"
       }
     ],
     "fuses": [
@@ -7347,6 +7419,108 @@
         "token": "ACV-E2EP",
         "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
         "PlasmaVault": "0x5504BD3a3aC332f19df86C3eDa21E0D5730d227a"
+      },
+      {
+        "name": "QA fw04 successor",
+        "token": "QAFW04",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xF7742050610d5CA23da8BD407AeA001bf380DdfF"
+      },
+      {
+        "name": "QA astro02 terminal",
+        "token": "QAA02",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x26D9E7951E06A42B4b32c9580cb88A960bA851A7"
+      },
+      {
+        "name": "FC QA USDC",
+        "token": "FCQAUSDC",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x3bD85ddb8E1B5F83a256227Db43D0E496b5dF65a"
+      },
+      {
+        "name": "Aave Test",
+        "token": "AAVEUSDC",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x56541e6940e2dc3744a515f10b5E4696bd60C431"
+      },
+      {
+        "name": "IPOR31216",
+        "token": "IP31216",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xE1ffc7D67eB030A6d84758F176b23866A9Ea7442"
+      },
+      {
+        "name": "IPOR538R86761",
+        "token": "IPOR538R",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xd14aD942f2ED2f36580e6243d066A617076FfEF6"
+      },
+      {
+        "name": "IPOR Test Vault",
+        "token": "IPX",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x24538bA3173764cCAF032a697B48B49D57D2e06c"
+      },
+      {
+        "name": "IPOR Safe Owned Vault",
+        "token": "IPX2",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x8b25909947441C1f73027e759e05cbFd5A8f65f7"
+      },
+      {
+        "name": "v641E Vault",
+        "token": "V641",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x881b375346ac2Cdc9d94383b5FF8fa23f990e2F5"
+      },
+      {
+        "name": "RelTest",
+        "token": "RLT",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x29f27717079AA608Ab158770427c3e336E669a40"
+      },
+      {
+        "name": "RelRole",
+        "token": "RRL",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xa2FC7267153FBfD781594ddbC54307db8319104B"
+      },
+      {
+        "name": "RelRole",
+        "token": "RRL",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xB066A2adBB0eE93377dd474d2C50e95E56E439D4"
+      },
+      {
+        "name": "RelRole",
+        "token": "RRL",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x42C8AD14e3C85A17eb6E3D6e62170Cb0016D1C6c"
+      },
+      {
+        "name": "RelRole",
+        "token": "RRL",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x6957cebC071d55DCD2d4E856ecbC1732Fcca29Bc"
+      },
+      {
+        "name": "Dev 4.3.0 Base Equity Basis Index",
+        "token": "dev-B430-IDX",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x996474c29ac09886F7e747a7aEE79099fd472A17"
+      },
+      {
+        "name": "Dev 4.3.0 Base NVDAc Pair",
+        "token": "dev-B430-NVDA",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0x516E4E45EE31f6B6DB249cb8ae1232143eC9721d"
+      },
+      {
+        "name": "Dev 4.3.0 Base GOOGLc Pair",
+        "token": "dev-B430-GOOGL",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "PlasmaVault": "0xc4dA788deA2523073598D156e2DF9c1EbbCF85Ad"
       }
     ],
     "fuses": [
@@ -11195,6 +11369,14 @@
           }
         }
       }
+    ],
+    "vaults": [
+      {
+        "name": "defcrobinhood-vault",
+        "token": "DEFCROBIN",
+        "asset": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+        "PlasmaVault": "0xe34517bA06F2BC8d5854204a87014CDcaC7C7A17"
+      }
     ]
   },
   "monad": {
@@ -11650,6 +11832,84 @@
         "token": "KUSDC",
         "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
         "PlasmaVault": "0xaA5Bb0efE3B627f53e2eF99EB7f84Ac13dbB1509"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad Equity Basis Index",
+        "token": "krDev420mIDX",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x1Da972402748Ae103451fF22bBBE20B740e46b7A"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad AAPL Pair",
+        "token": "krDev420mAAPL",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x8368283b9b9B169e047e000De7Eafd759f78D0a5"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad CRCL Pair",
+        "token": "krDev420mCRCL",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x12e7FA997ca1DF0031Dc9f2069f806aB6c443734"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad DRAM Pair",
+        "token": "krDev420mDRAM",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x09B0C29BF5CEA93DE3AD7213Ec59dBf12583eA08"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad GOOGL Pair",
+        "token": "krDev420mGOOGL",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x08978DdE045859e6bFE0DD706947CDf378B67D43"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad INTC Pair",
+        "token": "krDev420mINTC",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0xb318b926aaa18425744D69dE7784BbB3Fd8531b3"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad META Pair",
+        "token": "krDev420mMETA",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x3F559FB4256EeA0626e6C54799D188850DB12dAF"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad MU Pair",
+        "token": "krDev420mMU",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x8c24d0ab06aA25BF43F48aB85Bf44CDF1ff89A96"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad NVDA Pair",
+        "token": "krDev420mNVDA",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x40df7066164191574E0A368c295153F22C26aEd8"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad SKHY Pair",
+        "token": "krDev420mSKHY",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x3CF633969d2d152FEEA3E4A80761700Be9afF436"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad SNDK Pair",
+        "token": "krDev420mSNDK",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x75F9077eb91E6241A97aA9e300deECD98614B399"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad SPCX Pair",
+        "token": "krDev420mSPCX",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x58659a19b69CE238b3D2F062F1C00C8F3657761D"
+      },
+      {
+        "name": "Keyring Dev 4.2.0 Monad TSLA Pair",
+        "token": "krDev420mTSLA",
+        "asset": "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
+        "PlasmaVault": "0x0eD1b42853622F942571bEA79385913F3F74Df92"
       }
     ]
   },
@@ -12428,6 +12688,518 @@
         "token": "ipCREDIT",
         "asset": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
         "PlasmaVault": "0x8b1816F01986c03CC5f07BFAd20095D39e571E3B"
+      }
+    ]
+  },
+  "bnb": {
+    "fuses": [
+      {
+        "name": "AaveV3CollateralFuse",
+        "versions": {
+          "2026-12-22": "0xAd4080b86eC2ca96041866126C6E5FC13586494B"
+        }
+      },
+      {
+        "name": "AaveV3WithPriceOracleMiddlewareBalanceFuse",
+        "versions": {
+          "2026-12-22": "0xEC57A351778779882821e63E4883b5ad9Ac41A55"
+        }
+      },
+      {
+        "name": "AsyncActionBalanceFuse",
+        "versions": {
+          "2026-12-22": "0x86c33d9A5eE21cAA6Ec1c496Ac426b47F22D8c03"
+        }
+      },
+      {
+        "name": "AsyncActionFuse",
+        "versions": {
+          "2026-12-22": "0xA37f4B864Eaa094F3730254c373bf248D9Ec2B61"
+        }
+      },
+      {
+        "name": "BalanceFuseBurnRequestFee",
+        "versions": {
+          "2026-12-22": "0x8b3059394462F3884cF310f853735aa7d1cC59C5"
+        }
+      },
+      {
+        "name": "BalanceFuseErc20",
+        "versions": {
+          "2026-12-22": "0x1763d6E9b1Cbd664edD052bc4987AB3d50a46722"
+        }
+      },
+      {
+        "name": "BalanceFuseErc4626Market1",
+        "versions": {
+          "2026-12-22": "0xcF3D149834EFF2751d7213532624E6a9c2708DC4"
+        }
+      },
+      {
+        "name": "BalanceFuseErc4626Market2",
+        "versions": {
+          "2026-12-22": "0xA906e3ACAc494B8059987A208F88Ec849938267f"
+        }
+      },
+      {
+        "name": "BalanceFuseErc4626Market3",
+        "versions": {
+          "2026-12-22": "0x5dC3c3150ab59664F492AdBc86D3D8447830D448"
+        }
+      },
+      {
+        "name": "BalanceFuseErc4626Market4",
+        "versions": {
+          "2026-12-22": "0x535E2266B40E035628a2852280E5F8b5211538a4"
+        }
+      },
+      {
+        "name": "BalanceFuseErc4626Market5",
+        "versions": {
+          "2026-12-22": "0x96C351ab032E11b6c133Be3a54Ad27e37C9b2fD5"
+        }
+      },
+      {
+        "name": "BalanceFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0xdCBf0091eCf4a26A695AE4617aDda05768Be71E3"
+        }
+      },
+      {
+        "name": "BalanceFuseFlashLoanListaLending",
+        "versions": {
+          "2026-12-22": "0xAB211e434B905a825de034b9BE67e94c564BB213"
+        }
+      },
+      {
+        "name": "BalanceFuseFlashLoanMorpho",
+        "versions": {
+          "2026-12-22": "0x0c97c6CEC84e087f92B43f559A52bF718C664eE5"
+        }
+      },
+      {
+        "name": "BalanceFuseListaLending",
+        "versions": {
+          "2026-12-22": "0x454519fABeDaE066150177619F89bF92ca4c7730"
+        }
+      },
+      {
+        "name": "BalanceFuseMetaMorphoMarket0001",
+        "versions": {
+          "2026-12-22": "0x57FbbAe243B64f38b4aDA92E880DD99b6Cfb3FBA"
+        }
+      },
+      {
+        "name": "BalanceFuseMorpho",
+        "versions": {
+          "2026-12-22": "0x915b054e90ADFa422778DfCA71DbA0D53Ed042de"
+        }
+      },
+      {
+        "name": "BalanceFuseMorphoLiquidityInMarkets",
+        "versions": {
+          "2026-12-22": "0xb16775Cec99601A2ad98DFc4744762803D95477C"
+        }
+      },
+      {
+        "name": "BalanceFuseUniversalTokenSwapper",
+        "versions": {
+          "2026-12-22": "0xa21fF5e95A03D348f1760FA45f6B8B496066fbe6"
+        }
+      },
+      {
+        "name": "BalanceFuseValdora",
+        "versions": {
+          "2026-12-22": "0x69C62DA880c736dAf9a529B68744CCa5157Ae8dB"
+        }
+      },
+      {
+        "name": "BalanceFuseVeloraSwapper",
+        "versions": {
+          "2026-12-22": "0xABf08F0845595fFF5350213d4D1D5Db0802A3A80"
+        }
+      },
+      {
+        "name": "BalanceFuseVenusCore",
+        "versions": {
+          "2026-12-22": "0xAC88ECb2aC4A9086B0edbF8C9609c3457E2556e4"
+        }
+      },
+      {
+        "name": "BatchFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0xA3c9c7d5ef26cB7E9e4119d8DBA99794F7383A65"
+        }
+      },
+      {
+        "name": "BorrowFuseAaveV3",
+        "versions": {
+          "2026-12-22": "0x279f37896Ca1Ddf21E5BBC3eD86B2D2E74CF8355"
+        }
+      },
+      {
+        "name": "BorrowFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x85fe72e611B9Ad6F62D844e05de83c14feA14238"
+        }
+      },
+      {
+        "name": "BorrowFuseListaLending",
+        "versions": {
+          "2026-12-22": "0x6682BC868d4029F3C501D4e9CC8C7B0147091626"
+        }
+      },
+      {
+        "name": "BorrowFuseMorpho",
+        "versions": {
+          "2026-12-22": "0x4771ab5aa0c9E0c8Ef37EEEec5dC29dc1b7F5d74"
+        }
+      },
+      {
+        "name": "BorrowFuseVenusCore",
+        "versions": {
+          "2026-12-22": "0xFd2598a97bC356C1833Cec8FdAeC0574bAa0c449"
+        }
+      },
+      {
+        "name": "BurnRequestFeeFuse",
+        "versions": {
+          "2026-12-22": "0x63056CB04F5755F7ecB66e86CB017c64A013FD9e"
+        }
+      },
+      {
+        "name": "ClaimFuseValdora",
+        "versions": {
+          "2026-12-22": "0x22cf99F2d13A7E3BA75F08946A5fd60b5D4B1817"
+        }
+      },
+      {
+        "name": "ClaimRewardsFuseMorpho",
+        "versions": {
+          "2026-12-22": "0xcCA99ed9f4bB1fD471fa6F89914F5D21a2a3A86b"
+        }
+      },
+      {
+        "name": "CollateralFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x48E14b5363a0bfeDa01EEEc252E9BB2A221AdcCd"
+        }
+      },
+      {
+        "name": "CollateralFuseListaLending",
+        "versions": {
+          "2026-12-22": "0xC44c94Fbd320928b0dc04CC594151A20113aEEEB"
+        }
+      },
+      {
+        "name": "CollateralFuseMorpho",
+        "versions": {
+          "2026-12-22": "0x8848dA51cBc0d866A05069290f3cC0E1e02346A6"
+        }
+      },
+      {
+        "name": "ConfigureInstantWithdrawalFuse",
+        "versions": {
+          "2026-12-22": "0x28313DA09Ce23103FE6506757cADA067bD2d4713"
+        }
+      },
+      {
+        "name": "ControllerFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x319D34861faDF2813A0633848ec05C3FCEBBCf8b"
+        }
+      },
+      {
+        "name": "EnableMarketFuseVenusCore",
+        "versions": {
+          "2026-12-22": "0x778cb816E226B45dfd48B21E8A73B6DC522Ad669"
+        }
+      },
+      {
+        "name": "ExternalStateBalanceFuse",
+        "versions": {
+          "2026-12-22": "0x1262cEC27132CE895f977D3520Ce826b5003Adc8"
+        }
+      },
+      {
+        "name": "ExternalStateOperationFuse",
+        "versions": {
+          "2026-12-22": "0x19C300D4Bc230B8E70EAcdf5c71EafF9f59A28Cb"
+        }
+      },
+      {
+        "name": "ExternalStateRescueFuse",
+        "versions": {
+          "2026-12-22": "0xA034440EA3C5717b249641037c1344E0dFc9Cd66"
+        }
+      },
+      {
+        "name": "ExternalStateUnpauseFuse",
+        "versions": {
+          "2026-12-22": "0xB5687713014272e1B0A08aa8Ee6045289dd8BC6D"
+        }
+      },
+      {
+        "name": "FlashLoanFuseListaLending",
+        "versions": {
+          "2026-12-22": "0x5AaAdF8E48fA5FdCd4376d83504Cc82C17d5650f"
+        }
+      },
+      {
+        "name": "FlashloanFuseMorpho",
+        "versions": {
+          "2026-12-22": "0xAaC281A84153B6ED97f6070C30E9282c9FE39585"
+        }
+      },
+      {
+        "name": "FuseRedeemFromRequestPlasmaVaultMarket1",
+        "versions": {
+          "2026-12-22": "0x9d1F94d2807214Fb5F93e96B8945Ad8c8411378a"
+        }
+      },
+      {
+        "name": "FuseRequestSharesPlasmaVaultMarket1",
+        "versions": {
+          "2026-12-22": "0x33a3d6B3fBCf99B12da83741292851854A41383a"
+        }
+      },
+      {
+        "name": "MaintenanceFuseUpdateWithdrawManager",
+        "versions": {
+          "2026-12-22": "0xAE441e74625e096B1B483ed3080A7252fEC3a7C7"
+        }
+      },
+      {
+        "name": "MerklClaimFuse",
+        "versions": {
+          "2026-12-22": "0x6af2D7390E50FB369d5fC747EEA6cb8f311db2a8"
+        }
+      },
+      {
+        "name": "MerklClaimWrapperFuse",
+        "versions": {
+          "2026-12-22": "0xEfD883bb6c8B326Fc15c5C1be720D4511DD48569"
+        }
+      },
+      {
+        "name": "PlasmaVaultBalanceAssetsValidationFuse",
+        "versions": {
+          "2026-12-22": "0x6fD290FAbaEc31F7c0Ada46f688a39a39ddE15d8"
+        }
+      },
+      {
+        "name": "RepayWithATokensFuseAaveV3",
+        "versions": {
+          "2026-12-22": "0xBA8e9Dd856bD38d0CB27cB7Ce58B448c53Fd76ca"
+        }
+      },
+      {
+        "name": "RequestFeeRefundFuse",
+        "versions": {
+          "2026-12-22": "0x967dF435B54a31cb31b05988E821B6A12602D627"
+        }
+      },
+      {
+        "name": "RewardEulerTokenClaimFuse",
+        "versions": {
+          "2026-12-22": "0xBC68779dD2B971d67A7eD413F445F08425985980"
+        }
+      },
+      {
+        "name": "SupplyFuseAaveV3",
+        "versions": {
+          "2026-12-22": "0x061316419695A0181b453F27B854b59e6ac3486D"
+        }
+      },
+      {
+        "name": "SupplyFuseErc4626Market1",
+        "versions": {
+          "2026-12-22": "0xFb6fCC20730a6dcc5136F499D378e1c196d2dd31"
+        }
+      },
+      {
+        "name": "SupplyFuseErc4626Market2",
+        "versions": {
+          "2026-12-22": "0x6FB62f7498D22448EDA35df5cCd2d8EE5c99aB42"
+        }
+      },
+      {
+        "name": "SupplyFuseErc4626Market3",
+        "versions": {
+          "2026-12-22": "0x0be2FB93FAB500d95d81C868b6a97795825e7664"
+        }
+      },
+      {
+        "name": "SupplyFuseErc4626Market4",
+        "versions": {
+          "2026-12-22": "0xeE5f20121cea2C222095FBBe10C2e2Df923079Ef"
+        }
+      },
+      {
+        "name": "SupplyFuseErc4626Market5",
+        "versions": {
+          "2026-12-22": "0x531d4f299409a702F1B760Ac6cAd170EBCdfdEE8"
+        }
+      },
+      {
+        "name": "SupplyFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x2e145aefC5353bc6de45f5956555C59900A7B752"
+        }
+      },
+      {
+        "name": "SupplyFuseListaLending",
+        "versions": {
+          "2026-12-22": "0x7CFAf8eDC7b4a9396B7A8daD68a90e62e042BDac"
+        }
+      },
+      {
+        "name": "SupplyFuseMetaMorphoMarket0001",
+        "versions": {
+          "2026-12-22": "0x9189D22C387B032B750433F99bb9d2676Ea4Ae79"
+        }
+      },
+      {
+        "name": "SupplyFuseMorpho",
+        "versions": {
+          "2026-12-22": "0xb590c3E0EdcAb8f294884797F1a0af4CF6e128fD"
+        }
+      },
+      {
+        "name": "SupplyFuseMorphoLiquidityInMarkets",
+        "versions": {
+          "2026-12-22": "0x83745a95c2C8B023F723ea6e2b58Fd4A766438fa"
+        }
+      },
+      {
+        "name": "SupplyFuseMorphoWithCallBackData",
+        "versions": {
+          "2026-12-22": "0xEb9CEd6d6eD410fd09c367746C1f050234C474EB"
+        }
+      },
+      {
+        "name": "SupplyFuseValdora",
+        "versions": {
+          "2026-12-22": "0x5F63b2B1b5Ccb869Fc9cD63BD7068a7b7ddbc0bE"
+        }
+      },
+      {
+        "name": "SupplyFuseVenusCore",
+        "versions": {
+          "2026-12-22": "0x1591E9Dc744333DAca729DF5B9BBF766633c1989"
+        }
+      },
+      {
+        "name": "SwapDeployFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x821CBcF50E9AdD7b5D3F8E4A79912112F9D4eE68"
+        }
+      },
+      {
+        "name": "SwapFuseUniversalTokenSwapperWithVerification",
+        "versions": {
+          "2026-12-22": "0x17c5cb32017501EA9D9308e28623F0CB8d34c0F0"
+        }
+      },
+      {
+        "name": "SwapReconfigureFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x234B41CC4c1F4AEafcC742232AF4dDb0C821459a"
+        }
+      },
+      {
+        "name": "SwapRegistryFuseEulerV2",
+        "versions": {
+          "2026-12-22": "0x3e78e6F1dfe8Cee0dE09720D960B9aefe00C3086"
+        }
+      },
+      {
+        "name": "UniversalReaderBalanceFuses",
+        "versions": {
+          "2026-12-22": "0x9d8a7c43E475CB43e91663d006fCd33e31C6719E"
+        }
+      },
+      {
+        "name": "UniversalTokenSwapperEthFuse",
+        "versions": {
+          "2026-12-22": "0x67f08014E455f4de5a4295b744666cf957f57284"
+        }
+      },
+      {
+        "name": "UniversalTokenSwapperFuse",
+        "versions": {
+          "2026-12-22": "0x5A42E1AdB3eB3b1ae4051550A485b16AA470688A"
+        }
+      },
+      {
+        "name": "UpdateMarketsBalancesFuse",
+        "versions": {
+          "2026-12-22": "0x34884F0a9e6e4f3EC4965F3943e465690c781E0C"
+        }
+      },
+      {
+        "name": "VeloraSwapperFuse",
+        "versions": {
+          "2026-12-22": "0x40fd2d761F722031E4C40db3A734c2fA7ec78116"
+        }
+      }
+    ],
+    "prehooks": [
+      {
+        "name": "ExchangeRateValidatorPreHook",
+        "versions": {
+          "2026-12-22": "0x2E6b38123f9c2722245B6D7b436a8c14822f1859"
+        }
+      },
+      {
+        "name": "ExternalStatePausePreHook",
+        "versions": {
+          "2026-12-22": "0xe00D7DD8024EcDcdF9c72d59655840B2052C697e"
+        }
+      },
+      {
+        "name": "PreHookPauseFunction",
+        "versions": {
+          "2026-12-22": "0xf200c02a22E5CA73c71203B0058e002B7F835321"
+        }
+      },
+      {
+        "name": "PreHookUpdateBalancesIgnoreDust",
+        "versions": {
+          "2026-12-22": "0x69a74F04D6C7a4E72A195DA4A523BfB63eD21B9E"
+        }
+      }
+    ],
+    "price_oracles": [
+      {
+        "name": "PriceOracleMiddlewareUsdWithRolesProxy",
+        "versions": {
+          "2026-12-22_001": {
+            "address": "0xEB301510a883b98e9C1Ca3E526f0cD68BE1490AD",
+            "price_feeds": {
+              "0x55d398326f99059fF775485246999027B3197955": {
+                "symbol": "USDT",
+                "source": "0xB97Ad0E74fa7d920791E90258A6E2085088b4320"
+              },
+              "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d": {
+                "symbol": "USDC",
+                "source": "0x51597f405303C4377E36123cBc172b13269EA163"
+              },
+              "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c": {
+                "symbol": "WBNB",
+                "source": "0x0567F2323251f0Aab15c8dFb1967E4e8A7D42aeE"
+              },
+              "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c": {
+                "symbol": "BTCB",
+                "source": "0x264990fbd0A4796A3E3d8E37C4d5F87a3aCa5Ebf"
+              },
+              "0x2170Ed0880ac9A755fd29B2688956BD959F933F8": {
+                "symbol": "ETH",
+                "source": "0x9ef1B8c0E4F7dc8bF5719Ea496883DC6401d5b2e"
+              }
+            }
+          }
+        }
       }
     ]
   }

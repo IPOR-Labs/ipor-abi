@@ -118,7 +118,8 @@ def update_addresses_json(plasma_vaults_file, addresses_file):
                 "robinhood": {"vaults": []},
                 "monad": {"vaults": []},
                 "flare": {"vaults": []},
-                "polygon": {"vaults": []}
+                "polygon": {"vaults": []},
+                "bnb": {"vaults": []}
             }
 
         web3_connections = create_web3_connections()
@@ -151,6 +152,8 @@ def update_addresses_json(plasma_vaults_file, addresses_file):
                 chain = "flare"
             elif "polygon" in file_path:
                 chain = "polygon"
+            elif "bnb" in file_path:
+                chain = "bnb"
 
             if not chain:
                 continue

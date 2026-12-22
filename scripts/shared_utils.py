@@ -41,7 +41,8 @@ def get_rpc_urls():
         "robinhood": os.getenv("ROBINHOOD_RPC_URL"),
         "monad": os.getenv("MONAD_RPC_URL"),
         "flare": os.getenv("FLARE_RPC_URL"),
-        "polygon": os.getenv("POLYGON_RPC_URL")
+        "polygon": os.getenv("POLYGON_RPC_URL"),
+        "bnb": os.getenv("BNB_RPC_URL")
     }
 
 def validate_rpc_urls():
@@ -66,7 +67,8 @@ CHAIN_START_BLOCKS = {
     "robinhood": 5310759,
     "monad": 97099958,
     "flare": 68370000,
-    "polygon": 96391511
+    "polygon": 96391511,
+    "bnb": 136706447
 }
 
 # Chunk sizes for event fetching per chain
@@ -84,6 +86,7 @@ CHUNK_SIZES = {
     "monad": 10000,
     "flare": 10000,
     "polygon": 10000,
+    "bnb": 10000,
     "default": 10000    # Default chunk size for any unlisted chains
 }
 
@@ -101,7 +104,8 @@ EXPLORERS = {
     "robinhood": "https://robinhoodchain.blockscout.com/address/",
     "monad": "https://monadscan.com/address/",
     "flare": "https://flare-explorer.flare.network/address/",
-    "polygon": "https://polygonscan.com/address/"
+    "polygon": "https://polygonscan.com/address/",
+    "bnb": "https://bscscan.com/address/"
 }
 
 # Explorer types for URL generation
@@ -118,7 +122,8 @@ EXPLORER_TYPES = {
     "robinhood": "blockscout",
     "monad": "etherscan",
     "flare": "blockscout",
-    "polygon": "etherscan"
+    "polygon": "etherscan",
+    "bnb": "etherscan"
 }
 
 # Chain IDs
@@ -135,7 +140,8 @@ CHAIN_IDS = {
     "robinhood": "4663",
     "monad": "143",
     "flare": "14",
-    "polygon": "137"
+    "polygon": "137",
+    "bnb": "56"
 }
 
 # Chain display names
@@ -152,7 +158,8 @@ NAMES = {
     "robinhood": "Robinhood",
     "monad": "Monad",
     "flare": "Flare",
-    "polygon": "Polygon"
+    "polygon": "Polygon",
+    "bnb": "BNB"
 }
 
 # Common ABIs
@@ -238,7 +245,8 @@ def get_chain_from_path(path):
         "robinhood": "robinhood",
         "monad": "monad",
         "flare": "flare",
-        "polygon": "polygon"
+        "polygon": "polygon",
+        "bnb": "bnb"
     }
     
     for chain in chains:
