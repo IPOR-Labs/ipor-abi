@@ -6,7 +6,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## Fuses List
 
-*Last updated: 2026-12-22 17:23:26 UTC*
+*Last updated: 2026-12-23 00:03:27 UTC*
 
 ### Ethereum Fuses
 
@@ -1285,10 +1285,85 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | Fuse Name | Address / View in Explorer |
 |-----------|---------------------------|
 | `AaveV3CollateralFuse` | `0x87Ae650f3823227B10A5273939c8e94362f1Bb49` [View](https://monadscan.com/address/0x87Ae650f3823227B10A5273939c8e94362f1Bb49#code) |
-| `AaveV3WithPriceOracleMiddlewareBalanceFuse` | `0x651371Cd077aFdaFb0F954fa5Db1563Aa2e0e81A` [View](https://monadscan.com/address/0x651371Cd077aFdaFb0F954fa5Db1563Aa2e0e81A#code) |
+| `AaveV3WithPriceOracleMiddlewareBalanceFuse` | `0x873B2c7d0f5fC594aA56364CbF5618b6726CC9F4` [View](https://monadscan.com/address/0x873B2c7d0f5fC594aA56364CbF5618b6726CC9F4#code) |
 | `AsyncActionBalanceFuse` | `0x8fb894eDa39DDf145e80Abcac4c4553273D37383` [View](https://monadscan.com/address/0x8fb894eDa39DDf145e80Abcac4c4553273D37383#code) |
-| `AsyncActionFuse` | `0x261e27ee82e3903FcfDF1058ae66b1f514f43fF5` [View](https://monadscan.com/address/0x261e27ee82e3903FcfDF1058ae66b1f514f43fF5#code) |
+| `AsyncActionFuse` | `0x866Db27bd3A5bDe54e15b7973799Eb9c31FE6a22` [View](https://monadscan.com/address/0x866Db27bd3A5bDe54e15b7973799Eb9c31FE6a22#code) |
 | `BalanceFuseBurnRequestFee` | `0x1F36Ec1fa7c9b15130d7810f8A8977A1920c155b` [View](https://monadscan.com/address/0x1F36Ec1fa7c9b15130d7810f8A8977A1920c155b#code) |
+| `BalanceFuseErc20` | `0xACD2247dFf5632203E5A5eA72D2bA29E36542281` [View](https://monadscan.com/address/0xACD2247dFf5632203E5A5eA72D2bA29E36542281#code) |
+| `BalanceFuseErc4626Market1` | `0xE3Cb23043A040D3B72b84B609515799939c86791` [View](https://monadscan.com/address/0xE3Cb23043A040D3B72b84B609515799939c86791#code) |
+| `BalanceFuseErc4626Market2` | `0x283d9fa7FA6b4eff6BBC22843bB518Db7DFA2bD0` [View](https://monadscan.com/address/0x283d9fa7FA6b4eff6BBC22843bB518Db7DFA2bD0#code) |
+| `BalanceFuseErc4626Market3` | `0x436fd93884F1A75cfAA184056dA9FB191046F40A` [View](https://monadscan.com/address/0x436fd93884F1A75cfAA184056dA9FB191046F40A#code) |
+| `BalanceFuseErc4626Market4` | `0x8846542708DECc97bB2919F8a19e43fB83Cb48dd` [View](https://monadscan.com/address/0x8846542708DECc97bB2919F8a19e43fB83Cb48dd#code) |
+| `BalanceFuseErc4626Market5` | `0x7f6f3a9073A802AEd1e20CD84790B7396B2c3fC7` [View](https://monadscan.com/address/0x7f6f3a9073A802AEd1e20CD84790B7396B2c3fC7#code) |
+| `BalanceFuseEulerV2` | `0xd9D1364CFfb00C99A03367C015Be03E3C8218595` [View](https://monadscan.com/address/0xd9D1364CFfb00C99A03367C015Be03E3C8218595#code) |
+| `BalanceFuseFlashLoanMorpho` | `0x12eB847107d1560578a8B38Bd3D393F9fcb598cF` [View](https://monadscan.com/address/0x12eB847107d1560578a8B38Bd3D393F9fcb598cF#code) |
+| `BalanceFuseMetaMorphoMarket0001` | `0x3fAA7011CB2aA3E0bCAa4c40F7E7625EDE0064A6` [View](https://monadscan.com/address/0x3fAA7011CB2aA3E0bCAa4c40F7E7625EDE0064A6#code) |
+| `BalanceFuseMorpho` | `0x1316D002164a232C42D1f18348E35E26C33E7B69` [View](https://monadscan.com/address/0x1316D002164a232C42D1f18348E35E26C33E7B69#code) |
+| `BalanceFuseMorphoLiquidityInMarkets` | `0xDb88b217dce1c69cfb961c04Cdb1872Eaf1aD7a9` [View](https://monadscan.com/address/0xDb88b217dce1c69cfb961c04Cdb1872Eaf1aD7a9#code) |
+| `BalanceFuseSwapPositionsUniswapV3` | `0x1a65444119F19A0c41f94FDbfB869CC235527Be7` [View](https://monadscan.com/address/0x1a65444119F19A0c41f94FDbfB869CC235527Be7#code) |
+| `BalanceFuseSwapUniswapV2` | `0x110BfC0F62998B948ad8f760227C4DBC8e9EA801` [View](https://monadscan.com/address/0x110BfC0F62998B948ad8f760227C4DBC8e9EA801#code) |
+| `BalanceFuseSwapUniswapV3` | `0x04e54bb6929A05039369A6b232d73B323f87C58a` [View](https://monadscan.com/address/0x04e54bb6929A05039369A6b232d73B323f87C58a#code) |
+| `BalanceFuseUniswapV4` | `0x8a4aF18230FbA41344f317d884E457A25f710cb9` [View](https://monadscan.com/address/0x8a4aF18230FbA41344f317d884E457A25f710cb9#code) |
+| `BalanceFuseUniversalTokenSwapper` | `0xE947DCc1AdE1C2B42Fc873B06183D4964CC99F24` [View](https://monadscan.com/address/0xE947DCc1AdE1C2B42Fc873B06183D4964CC99F24#code) |
+| `BalanceFuseUniversalTokenSwapperV2` | `0x4c79BBaCbeF071675fB223Bfc67AcA14A0109fCA` [View](https://monadscan.com/address/0x4c79BBaCbeF071675fB223Bfc67AcA14A0109fCA#code) |
+| `BorrowFuseAaveV3` | `0xc540Aaa399e7c12B33969596D6deE2B39D11e65C` [View](https://monadscan.com/address/0xc540Aaa399e7c12B33969596D6deE2B39D11e65C#code) |
+| `BorrowFuseEulerV2` | `0x4b86ECc83c2aE981A5B0eAbD69307B016E26FeE6` [View](https://monadscan.com/address/0x4b86ECc83c2aE981A5B0eAbD69307B016E26FeE6#code) |
+| `BorrowFuseMorpho` | `0xb762A44839957096ae83091fcaf38249D9950feB` [View](https://monadscan.com/address/0xb762A44839957096ae83091fcaf38249D9950feB#code) |
+| `BurnRequestFeeFuse` | `0x2f4fEdF9E81336b91f2484729760DeD751ae8986` [View](https://monadscan.com/address/0x2f4fEdF9E81336b91f2484729760DeD751ae8986#code) |
+| `BurnRequestFeeFuseV2` | `0x3c74f4878e4A6a05c6d1c59EE028803e0013F47c` [View](https://monadscan.com/address/0x3c74f4878e4A6a05c6d1c59EE028803e0013F47c#code) |
+| `CcipCrosschainCommandFuse` | `0x2E50F57e80a0F63d8FdFFF0D32f9bd034EB8642D` [View](https://monadscan.com/address/0x2E50F57e80a0F63d8FdFFF0D32f9bd034EB8642D#code) |
+| `CcipCrosschainSupplyFuse` | `0xd5488063db3097A62C5D918a7A75f249BDCc36F9` [View](https://monadscan.com/address/0xd5488063db3097A62C5D918a7A75f249BDCc36F9#code) |
+| `ClaimRewardsFuseMorpho` | `0x5ce38AaDb48c68f0EbE8aF26F9ba2ef460e2608d` [View](https://monadscan.com/address/0x5ce38AaDb48c68f0EbE8aF26F9ba2ef460e2608d#code) |
+| `CollateralFuseEulerV2` | `0x4e045B1CE1D1b1838011b76d2E4a7Fc898ca8262` [View](https://monadscan.com/address/0x4e045B1CE1D1b1838011b76d2E4a7Fc898ca8262#code) |
+| `CollateralFuseMorpho` | `0xd4C839FEc976E3894aC74eDf046C59A3974e5b89` [View](https://monadscan.com/address/0xd4C839FEc976E3894aC74eDf046C59A3974e5b89#code) |
+| `CollectFuseUniswapV4` | `0x7dF034513006549C4C02Ea463AEb295736B2E7b1` [View](https://monadscan.com/address/0x7dF034513006549C4C02Ea463AEb295736B2E7b1#code) |
+| `CollectSwapFuseUniswapV3` | `0x6611efab4b190a30e09B2Aa139A709ab915D34ED` [View](https://monadscan.com/address/0x6611efab4b190a30e09B2Aa139A709ab915D34ED#code) |
+| `ConfigureInstantWithdrawalFuse` | `0xeD4Fb7220CC15A9D033D91F8B84A8865FC54aBcf` [View](https://monadscan.com/address/0xeD4Fb7220CC15A9D033D91F8B84A8865FC54aBcf#code) |
+| `ControllerFuseEulerV2` | `0x523223644297F02AD269B6225702e51076a5D9e5` [View](https://monadscan.com/address/0x523223644297F02AD269B6225702e51076a5D9e5#code) |
+| `CrosschainBalanceFuse` | `0x091f30114dC270a18013557a41F5F25889369c80` [View](https://monadscan.com/address/0x091f30114dC270a18013557a41F5F25889369c80#code) |
+| `CrosschainClaimFuse` | `0xf4Ef4320fABd270Fdf10dC0d115587F66B7F8445` [View](https://monadscan.com/address/0xf4Ef4320fABd270Fdf10dC0d115587F66B7F8445#code) |
+| `EulerV2BatchFuse` | `0x8078e9F9f2Bd788DDA5a1F4526078c1a2DE42cC5` [View](https://monadscan.com/address/0x8078e9F9f2Bd788DDA5a1F4526078c1a2DE42cC5#code) |
+| `FlashloanFuseMorpho` | `0x5964Dd57bEc7CaCcfd896E4e0189B26303D7A22c` [View](https://monadscan.com/address/0x5964Dd57bEc7CaCcfd896E4e0189B26303D7A22c#code) |
+| `FuseRedeemFromRequestPlasmaVaultMarket1` | `0x9eac1079ee26dB0C9158a470b484c2f6eD15819a` [View](https://monadscan.com/address/0x9eac1079ee26dB0C9158a470b484c2f6eD15819a#code) |
+| `FuseRequestSharesPlasmaVaultMarket1` | `0x3db2A1ba8DFb1fD76733e256Ffa6Fc6721E10916` [View](https://monadscan.com/address/0x3db2A1ba8DFb1fD76733e256Ffa6Fc6721E10916#code) |
+| `FuseRequestSharesPlasmaVaultV2` | `0xfBA2F28b79a76D25D9c4D7f8C560B45913D70633` [View](https://monadscan.com/address/0xfBA2F28b79a76D25D9c4D7f8C560B45913D70633#code) |
+| `MerklClaimFuse` | `0x0f0f8ec542820f54e117fe1Bf0Fe8e7624833354` [View](https://monadscan.com/address/0x0f0f8ec542820f54e117fe1Bf0Fe8e7624833354#code) |
+| `MerklClaimWrapperFuse` | `0x8023C149d2B9fd750Db1583F69DE87566Ed77C03` [View](https://monadscan.com/address/0x8023C149d2B9fd750Db1583F69DE87566Ed77C03#code) |
+| `ModifyPositionFuseUniswapV4` | `0x27284ca35047Fd1A8517F4f1136E2D9c6eF66210` [View](https://monadscan.com/address/0x27284ca35047Fd1A8517F4f1136E2D9c6eF66210#code) |
+| `ModifyPositionSwapFuseUniswapV3` | `0xF20113D3a312D367DE28cFF3C116c041FC425F0b` [View](https://monadscan.com/address/0xF20113D3a312D367DE28cFF3C116c041FC425F0b#code) |
+| `NewPositionFuseUniswapV4` | `0x8B9633534B491C1C1c56Ce43BF76210E5BB7c4A8` [View](https://monadscan.com/address/0x8B9633534B491C1C1c56Ce43BF76210E5BB7c4A8#code) |
+| `NewPositionSwapFuseUniswapV3` | `0x308dEbF39BE2d11f2AF4725644758f8CC5fbBF6d` [View](https://monadscan.com/address/0x308dEbF39BE2d11f2AF4725644758f8CC5fbBF6d#code) |
+| `PlasmaVaultBalanceAssetsValidationFuse` | `0x6017FB335BBFC6969b7C09641826D10A924fCb3A` [View](https://monadscan.com/address/0x6017FB335BBFC6969b7C09641826D10A924fCb3A#code) |
+| `RequestFeeRefundFuse` | `0x4319C991F24A3e09a810FAB8f20fB14cBe30eE6e` [View](https://monadscan.com/address/0x4319C991F24A3e09a810FAB8f20fB14cBe30eE6e#code) |
+| `SupplyFuseAaveV3` | `0xA1851251eba3bE35fA87A56b7223F2Ff844d26B9` [View](https://monadscan.com/address/0xA1851251eba3bE35fA87A56b7223F2Ff844d26B9#code) |
+| `SupplyFuseErc4626Market1` | `0x46D35C87674b5226199175BA11d81Ce190FC8b9f` [View](https://monadscan.com/address/0x46D35C87674b5226199175BA11d81Ce190FC8b9f#code) |
+| `SupplyFuseErc4626Market2` | `0xb84782B9B409eb55640c8c7f9152cd8DB714e496` [View](https://monadscan.com/address/0xb84782B9B409eb55640c8c7f9152cd8DB714e496#code) |
+| `SupplyFuseErc4626Market3` | `0xF9F159e835f9f09826307E613c23835470B628af` [View](https://monadscan.com/address/0xF9F159e835f9f09826307E613c23835470B628af#code) |
+| `SupplyFuseErc4626Market4` | `0x2ae8156793db71002c8E3C0b82711AAD2c4beCD8` [View](https://monadscan.com/address/0x2ae8156793db71002c8E3C0b82711AAD2c4beCD8#code) |
+| `SupplyFuseErc4626Market5` | `0x58b5477d8a8424540C13A75163c52c838f9E9961` [View](https://monadscan.com/address/0x58b5477d8a8424540C13A75163c52c838f9E9961#code) |
+| `SupplyFuseEulerV2` | `0x62f5eF2665d5B63D783082EA24BAD2187Fd891E3` [View](https://monadscan.com/address/0x62f5eF2665d5B63D783082EA24BAD2187Fd891E3#code) |
+| `SupplyFuseMetaMorphoMarket0001` | `0x7ADCD66c8A2527d40D63D8cedd9538a75bCB83Bf` [View](https://monadscan.com/address/0x7ADCD66c8A2527d40D63D8cedd9538a75bCB83Bf#code) |
+| `SupplyFuseMorpho` | `0x73b08326234C79A7a3E174E6B701e18FF25b0eEE` [View](https://monadscan.com/address/0x73b08326234C79A7a3E174E6B701e18FF25b0eEE#code) |
+| `SupplyFuseMorphoLiquidityInMarkets` | `0x3eDAd156fCedbf938c11370A85858f41B2B2f3b5` [View](https://monadscan.com/address/0x3eDAd156fCedbf938c11370A85858f41B2B2f3b5#code) |
+| `SupplyFuseMorphoWithCallBackData` | `0x2ed9781054bD4dc105FDd5C5Da1619618F7CdB66` [View](https://monadscan.com/address/0x2ed9781054bD4dc105FDd5C5Da1619618F7CdB66#code) |
+| `SwapFuseUniswapV2` | `0xc890F5B9833012f34255BFEb49185194Cc432D98` [View](https://monadscan.com/address/0xc890F5B9833012f34255BFEb49185194Cc432D98#code) |
+| `SwapFuseUniswapV3` | `0x97B76A228F066e75a1Eb4Dc4817141859Cf0Af1A` [View](https://monadscan.com/address/0x97B76A228F066e75a1Eb4Dc4817141859Cf0Af1A#code) |
+| `SwapFuseUniversalTokenSwapperWithVerification` | `0x27552970453674008C48cF234E76F43989fcc096` [View](https://monadscan.com/address/0x27552970453674008C48cF234E76F43989fcc096#code) |
+| `SwapFuseUniversalTokenSwapperWithVerificationV2` | `0x1d95763aa4Ad228199DC2EDAde81Cf1778Ae9A19` [View](https://monadscan.com/address/0x1d95763aa4Ad228199DC2EDAde81Cf1778Ae9A19#code) |
+| `UniversalReaderBalanceFuses` | `0xf198bA08DA9fec0D73aECBDf93389aC6F98eec8B` [View](https://monadscan.com/address/0xf198bA08DA9fec0D73aECBDf93389aC6F98eec8B#code) |
+| `UniversalTokenSwapperEthFuse` | `0x4AE7C862BBBa3fCaA54C7d6477c475aedebab0c3` [View](https://monadscan.com/address/0x4AE7C862BBBa3fCaA54C7d6477c475aedebab0c3#code) |
+| `UniversalTokenSwapperEthFuseV2` | `0xb22c4a76b03E178CF1981b36cF74599DF983Bde1` [View](https://monadscan.com/address/0xb22c4a76b03E178CF1981b36cF74599DF983Bde1#code) |
+| `UniversalTokenSwapperFuse` | `0x368f5903BcF61A4b942a5c76234c387224F69d4C` [View](https://monadscan.com/address/0x368f5903BcF61A4b942a5c76234c387224F69d4C#code) |
+| `UniversalTokenSwapperFuseV2` | `0x6eED66A5fA314C5B102D2046908d4BDaaD53bAb5` [View](https://monadscan.com/address/0x6eED66A5fA314C5B102D2046908d4BDaaD53bAb5#code) |
+| `UniversalTokenSwapperNativeTokenFuseV2` | `0x0F13765c4e753A70F26F770AD4153F821D059226` [View](https://monadscan.com/address/0x0F13765c4e753A70F26F770AD4153F821D059226#code) |
+| `UpdateMarketsBalancesFuse` | `0x0a623D2e1b00889f43fa7D1A36724AB7076a4aD4` [View](https://monadscan.com/address/0x0a623D2e1b00889f43fa7D1A36724AB7076a4aD4#code) |
+
+#### Monad Older Fuses Versions
+
+| Fuse Name | Address / View in Explorer |
+|-----------|---------------------------|
+| `AaveV3WithPriceOracleMiddlewareBalanceFuse` | `0x651371Cd077aFdaFb0F954fa5Db1563Aa2e0e81A` [View](https://monadscan.com/address/0x651371Cd077aFdaFb0F954fa5Db1563Aa2e0e81A#code) |
+| `AsyncActionFuse` | `0x261e27ee82e3903FcfDF1058ae66b1f514f43fF5` [View](https://monadscan.com/address/0x261e27ee82e3903FcfDF1058ae66b1f514f43fF5#code) |
 | `BalanceFuseErc20` | `0xD384dFc6b63Cf4617e5954364aeA67cBADA5d8F7` [View](https://monadscan.com/address/0xD384dFc6b63Cf4617e5954364aeA67cBADA5d8F7#code) |
 | `BalanceFuseErc4626Market1` | `0x43003Bff3242b26FBE880942896f597873F8B71B` [View](https://monadscan.com/address/0x43003Bff3242b26FBE880942896f597873F8B71B#code) |
 | `BalanceFuseErc4626Market2` | `0x62804a5361F1F2E01C019d110AF3F4479B7D82C9` [View](https://monadscan.com/address/0x62804a5361F1F2E01C019d110AF3F4479B7D82C9#code) |
@@ -1296,41 +1371,19 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `BalanceFuseErc4626Market4` | `0x6b79d8E22d51646e47674940E25C0a3E7C22666a` [View](https://monadscan.com/address/0x6b79d8E22d51646e47674940E25C0a3E7C22666a#code) |
 | `BalanceFuseErc4626Market5` | `0xdccA01dD7D90F60af0E283562d6c65D58923Fa16` [View](https://monadscan.com/address/0xdccA01dD7D90F60af0E283562d6c65D58923Fa16#code) |
 | `BalanceFuseEulerV2` | `0x78c4E2Dd229E4b1C485A3983e3C46B84C128034c` [View](https://monadscan.com/address/0x78c4E2Dd229E4b1C485A3983e3C46B84C128034c#code) |
-| `BalanceFuseFlashLoanMorpho` | `0x12eB847107d1560578a8B38Bd3D393F9fcb598cF` [View](https://monadscan.com/address/0x12eB847107d1560578a8B38Bd3D393F9fcb598cF#code) |
 | `BalanceFuseMetaMorphoMarket0001` | `0x3B2fcF855444bCA9031298F34acF2321E1807fB2` [View](https://monadscan.com/address/0x3B2fcF855444bCA9031298F34acF2321E1807fB2#code) |
 | `BalanceFuseMorpho` | `0x4217d1A8795E5CF8B716cEe85d775Bfb93A31092` [View](https://monadscan.com/address/0x4217d1A8795E5CF8B716cEe85d775Bfb93A31092#code) |
-| `BalanceFuseMorphoLiquidityInMarkets` | `0xDb88b217dce1c69cfb961c04Cdb1872Eaf1aD7a9` [View](https://monadscan.com/address/0xDb88b217dce1c69cfb961c04Cdb1872Eaf1aD7a9#code) |
 | `BalanceFuseSwapPositionsUniswapV3` | `0x056Ab00643dF4BEB8826112A920088AcA828FAa9` [View](https://monadscan.com/address/0x056Ab00643dF4BEB8826112A920088AcA828FAa9#code) |
-| `BalanceFuseSwapUniswapV2` | `0x110BfC0F62998B948ad8f760227C4DBC8e9EA801` [View](https://monadscan.com/address/0x110BfC0F62998B948ad8f760227C4DBC8e9EA801#code) |
-| `BalanceFuseSwapUniswapV3` | `0x04e54bb6929A05039369A6b232d73B323f87C58a` [View](https://monadscan.com/address/0x04e54bb6929A05039369A6b232d73B323f87C58a#code) |
-| `BalanceFuseUniswapV4` | `0x8a4aF18230FbA41344f317d884E457A25f710cb9` [View](https://monadscan.com/address/0x8a4aF18230FbA41344f317d884E457A25f710cb9#code) |
-| `BalanceFuseUniversalTokenSwapper` | `0xE947DCc1AdE1C2B42Fc873B06183D4964CC99F24` [View](https://monadscan.com/address/0xE947DCc1AdE1C2B42Fc873B06183D4964CC99F24#code) |
-| `BalanceFuseUniversalTokenSwapperV2` | `0x4c79BBaCbeF071675fB223Bfc67AcA14A0109fCA` [View](https://monadscan.com/address/0x4c79BBaCbeF071675fB223Bfc67AcA14A0109fCA#code) |
-| `BorrowFuseAaveV3` | `0xc540Aaa399e7c12B33969596D6deE2B39D11e65C` [View](https://monadscan.com/address/0xc540Aaa399e7c12B33969596D6deE2B39D11e65C#code) |
 | `BorrowFuseEulerV2` | `0x7536b7124fEfF160504b6cBD0E412C51C1B32f31` [View](https://monadscan.com/address/0x7536b7124fEfF160504b6cBD0E412C51C1B32f31#code) |
-| `BorrowFuseMorpho` | `0xb762A44839957096ae83091fcaf38249D9950feB` [View](https://monadscan.com/address/0xb762A44839957096ae83091fcaf38249D9950feB#code) |
-| `BurnRequestFeeFuse` | `0x2f4fEdF9E81336b91f2484729760DeD751ae8986` [View](https://monadscan.com/address/0x2f4fEdF9E81336b91f2484729760DeD751ae8986#code) |
-| `BurnRequestFeeFuseV2` | `0x3c74f4878e4A6a05c6d1c59EE028803e0013F47c` [View](https://monadscan.com/address/0x3c74f4878e4A6a05c6d1c59EE028803e0013F47c#code) |
-| `ClaimRewardsFuseMorpho` | `0x5ce38AaDb48c68f0EbE8aF26F9ba2ef460e2608d` [View](https://monadscan.com/address/0x5ce38AaDb48c68f0EbE8aF26F9ba2ef460e2608d#code) |
 | `CollateralFuseEulerV2` | `0x8025a01df1C32358EEFd5c9D8546679b7000a59A` [View](https://monadscan.com/address/0x8025a01df1C32358EEFd5c9D8546679b7000a59A#code) |
-| `CollateralFuseMorpho` | `0xd4C839FEc976E3894aC74eDf046C59A3974e5b89` [View](https://monadscan.com/address/0xd4C839FEc976E3894aC74eDf046C59A3974e5b89#code) |
-| `CollectFuseUniswapV4` | `0x7dF034513006549C4C02Ea463AEb295736B2E7b1` [View](https://monadscan.com/address/0x7dF034513006549C4C02Ea463AEb295736B2E7b1#code) |
-| `CollectSwapFuseUniswapV3` | `0x6611efab4b190a30e09B2Aa139A709ab915D34ED` [View](https://monadscan.com/address/0x6611efab4b190a30e09B2Aa139A709ab915D34ED#code) |
 | `ConfigureInstantWithdrawalFuse` | `0x481577CA11b4e19840FEBb5BC699C7637BE400A9` [View](https://monadscan.com/address/0x481577CA11b4e19840FEBb5BC699C7637BE400A9#code) |
 | `ControllerFuseEulerV2` | `0x4b2E3cE10A36Dd900Bf78B7FB54D31b7689a0F56` [View](https://monadscan.com/address/0x4b2E3cE10A36Dd900Bf78B7FB54D31b7689a0F56#code) |
 | `EulerV2BatchFuse` | `0xcF6b356A15Ad5004310388dE2b54A4C851880b7d` [View](https://monadscan.com/address/0xcF6b356A15Ad5004310388dE2b54A4C851880b7d#code) |
-| `FlashloanFuseMorpho` | `0x5964Dd57bEc7CaCcfd896E4e0189B26303D7A22c` [View](https://monadscan.com/address/0x5964Dd57bEc7CaCcfd896E4e0189B26303D7A22c#code) |
 | `FuseRedeemFromRequestPlasmaVaultMarket1` | `0x5700Fa07ba21F88d4c7341ED7b04bF59bC038233` [View](https://monadscan.com/address/0x5700Fa07ba21F88d4c7341ED7b04bF59bC038233#code) |
-| `FuseRequestSharesPlasmaVaultMarket1` | `0x3db2A1ba8DFb1fD76733e256Ffa6Fc6721E10916` [View](https://monadscan.com/address/0x3db2A1ba8DFb1fD76733e256Ffa6Fc6721E10916#code) |
 | `FuseRequestSharesPlasmaVaultV2` | `0x502F3BFBF5De0C0F35fEab7E5A75C96D2728dF61` [View](https://monadscan.com/address/0x502F3BFBF5De0C0F35fEab7E5A75C96D2728dF61#code) |
-| `MerklClaimFuse` | `0x0f0f8ec542820f54e117fe1Bf0Fe8e7624833354` [View](https://monadscan.com/address/0x0f0f8ec542820f54e117fe1Bf0Fe8e7624833354#code) |
-| `MerklClaimWrapperFuse` | `0x8023C149d2B9fd750Db1583F69DE87566Ed77C03` [View](https://monadscan.com/address/0x8023C149d2B9fd750Db1583F69DE87566Ed77C03#code) |
 | `ModifyPositionFuseUniswapV4` | `0x3E51Df675BF38D42Bd90F106ea529E9f38613903` [View](https://monadscan.com/address/0x3E51Df675BF38D42Bd90F106ea529E9f38613903#code) |
 | `ModifyPositionSwapFuseUniswapV3` | `0x6504f8518000b60E7F74F34B1943b3E7f66627CD` [View](https://monadscan.com/address/0x6504f8518000b60E7F74F34B1943b3E7f66627CD#code) |
-| `NewPositionFuseUniswapV4` | `0x8B9633534B491C1C1c56Ce43BF76210E5BB7c4A8` [View](https://monadscan.com/address/0x8B9633534B491C1C1c56Ce43BF76210E5BB7c4A8#code) |
 | `NewPositionSwapFuseUniswapV3` | `0x332DBe52130235b8F89c06eE643FfF548C6a2814` [View](https://monadscan.com/address/0x332DBe52130235b8F89c06eE643FfF548C6a2814#code) |
-| `PlasmaVaultBalanceAssetsValidationFuse` | `0x6017FB335BBFC6969b7C09641826D10A924fCb3A` [View](https://monadscan.com/address/0x6017FB335BBFC6969b7C09641826D10A924fCb3A#code) |
-| `RequestFeeRefundFuse` | `0x4319C991F24A3e09a810FAB8f20fB14cBe30eE6e` [View](https://monadscan.com/address/0x4319C991F24A3e09a810FAB8f20fB14cBe30eE6e#code) |
 | `SupplyFuseAaveV3` | `0x028BAF1142727ea0242b3AEd7873026B9E105581` [View](https://monadscan.com/address/0x028BAF1142727ea0242b3AEd7873026B9E105581#code) |
 | `SupplyFuseErc4626Market1` | `0x488c020D13A5c5710042353a0B29eF673809C982` [View](https://monadscan.com/address/0x488c020D13A5c5710042353a0B29eF673809C982#code) |
 | `SupplyFuseErc4626Market2` | `0xB318945117B8146c2BC987B4bB3bf284feE8dC50` [View](https://monadscan.com/address/0xB318945117B8146c2BC987B4bB3bf284feE8dC50#code) |
@@ -1346,9 +1399,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 | `SwapFuseUniswapV3` | `0xF966b486bFd31d3009bCB3D0599BDD418f669411` [View](https://monadscan.com/address/0xF966b486bFd31d3009bCB3D0599BDD418f669411#code) |
 | `SwapFuseUniversalTokenSwapperWithVerification` | `0x9293b5C183800Ed764fe5026933432Ad3E7CC4ca` [View](https://monadscan.com/address/0x9293b5C183800Ed764fe5026933432Ad3E7CC4ca#code) |
 | `SwapFuseUniversalTokenSwapperWithVerificationV2` | `0x71DEfaE422AA32fA65a2026D368B472529Ee888a` [View](https://monadscan.com/address/0x71DEfaE422AA32fA65a2026D368B472529Ee888a#code) |
-| `UniversalReaderBalanceFuses` | `0xf198bA08DA9fec0D73aECBDf93389aC6F98eec8B` [View](https://monadscan.com/address/0xf198bA08DA9fec0D73aECBDf93389aC6F98eec8B#code) |
 | `UniversalTokenSwapperEthFuse` | `0x122f84c2d25CDEEEf5383BdA62F14d22983aD818` [View](https://monadscan.com/address/0x122f84c2d25CDEEEf5383BdA62F14d22983aD818#code) |
-| `UniversalTokenSwapperEthFuseV2` | `0xb22c4a76b03E178CF1981b36cF74599DF983Bde1` [View](https://monadscan.com/address/0xb22c4a76b03E178CF1981b36cF74599DF983Bde1#code) |
 | `UniversalTokenSwapperFuse` | `0xCfc643d02c67649613A743851d72CC5FE7041998` [View](https://monadscan.com/address/0xCfc643d02c67649613A743851d72CC5FE7041998#code) |
 | `UniversalTokenSwapperFuseV2` | `0xB968799bA0DA0CF983241ED010f7d4A754E521F0` [View](https://monadscan.com/address/0xB968799bA0DA0CF983241ED010f7d4A754E521F0#code) |
 | `UpdateMarketsBalancesFuse` | `0x472d3e6CDE215f117FaF5ed1220066E862972FE0` [View](https://monadscan.com/address/0x472d3e6CDE215f117FaF5ed1220066E862972FE0#code) |
@@ -1561,7 +1612,7 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 ## PreHooks List
 
-*Last updated: 2026-12-22 17:23:27 UTC*
+*Last updated: 2026-12-23 00:03:40 UTC*
 
 ### Ethereum PreHooks
 
@@ -1690,9 +1741,16 @@ In this repository you can find all ABIs of deployed smart contracts and all add
 
 | PreHook Name | Address / View in Explorer |
 |-----------|---------------------------|
-| `ExchangeRateValidatorPreHook` | `0xb7193D84d07ae593268CF93241679bDDEA5f1735` [View](https://monadscan.com/address/0xb7193D84d07ae593268CF93241679bDDEA5f1735#code) |
+| `CrosschainNavValidationPreHook` | `0xf814AbAD7664E61c328A50Ed02197A89127d0A57` [View](https://monadscan.com/address/0xf814AbAD7664E61c328A50Ed02197A89127d0A57#code) |
+| `ExchangeRateValidatorPreHook` | `0xd97E827bE7385BA29C5993474Cc2d29724c57a8A` [View](https://monadscan.com/address/0xd97E827bE7385BA29C5993474Cc2d29724c57a8A#code) |
 | `PreHookPauseFunction` | `0x2d5cFA588F6d14cB6DABAAE72B9AC39977ED8852` [View](https://monadscan.com/address/0x2d5cFA588F6d14cB6DABAAE72B9AC39977ED8852#code) |
 | `PreHookUpdateBalancesIgnoreDust` | `0xb1ed081BC17BB61508fE115ec39827324A1BaA38` [View](https://monadscan.com/address/0xb1ed081BC17BB61508fE115ec39827324A1BaA38#code) |
+
+#### Monad Older PreHooks Versions
+
+| PreHook Name | Address / View in Explorer |
+|-----------|---------------------------|
+| `ExchangeRateValidatorPreHook` | `0xb7193D84d07ae593268CF93241679bDDEA5f1735` [View](https://monadscan.com/address/0xb7193D84d07ae593268CF93241679bDDEA5f1735#code) |
 
 ### Flare PreHooks
 
