@@ -239,7 +239,8 @@ def update_addresses_json(priceoracles_file, addresses_file):
                 "robinhood": {"price_oracles": []},
                 "monad": {"price_oracles": []},
                 "flare": {"price_oracles": []},
-                "polygon": {"price_oracles": []}
+                "polygon": {"price_oracles": []},
+                "bnb": {"price_oracles": []}
             }
 
         blockchain_priceoracles = {
@@ -255,7 +256,8 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "robinhood": {},
             "monad": {},
             "flare": {},
-            "polygon": {}
+            "polygon": {},
+            "bnb": {}
         }
 
         web3_connections = create_web3_connections()
@@ -286,7 +288,8 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "robinhood": {},
             "monad": {},
             "flare": {},
-            "polygon": {}
+            "polygon": {},
+            "bnb": {}
         }
 
         unique_addresses = {
@@ -302,7 +305,8 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "robinhood": {},
             "monad": {},
             "flare": {},
-            "polygon": {}
+            "polygon": {},
+            "bnb": {}
         }
 
         address_to_date_key = {
@@ -318,7 +322,8 @@ def update_addresses_json(priceoracles_file, addresses_file):
             "robinhood": {},
             "monad": {},
             "flare": {},
-            "polygon": {}
+            "polygon": {},
+            "bnb": {}
         }
 
         for file_path, priceoracles in priceoracles_data.items():
@@ -349,6 +354,8 @@ def update_addresses_json(priceoracles_file, addresses_file):
                 chain = "flare"
             elif "polygon" in file_path:
                 chain = "polygon"
+            elif "bnb" in file_path:
+                chain = "bnb"
 
             if not chain:
                 continue
